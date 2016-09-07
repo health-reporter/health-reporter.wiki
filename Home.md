@@ -1,1 +1,4 @@
-Welcome to the health-reporter wiki!
+# Iteration 1
+* [Functional requirements](https://github.com/BA5S85/health-reporter/wiki/Functional-requirements)
+* [Non-functional requirements](https://github.com/BA5S85/health-reporter/wiki/Non-functional-requirements)
+* [Project plan](https://github.com/BA5S85/health-reporter/wiki/Project-plan)

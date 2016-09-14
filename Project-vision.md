@@ -1,0 +1,5 @@
+Health Reporter is a Windows desktop application that is targeted at health professionals who make health and fitness appraisals. That could be organizations and companies specializing in doing executive assessments, fitness clubs, universities, sport teams and so on. Basically, anyone who needs to know what the health and fitness level of the population is.
+
+The application is meant to be used for recording and evaluating the results of health appraisals. The user can add new clients, tests and test results into the system as well as update and delete already inserted data. The software evaluates test scores by comparing test results to established ranges, for age and gender.
+
+After the measurement is taken, the results have to be presented. However, making them look attractive and understandable to users is extremely time consuming. Our software presents the results to the users in a way that makes sence to them. The project aims to create an easy to use and flexible application that could make recording and managing tests results easier for health professionals and lessen their effort of giving a health appraisal.

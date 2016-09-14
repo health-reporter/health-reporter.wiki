@@ -39,6 +39,7 @@
 * Roles
   * Full-Stack Developer
   * Server Administrator
+  * QA Automation Engineer
   * QA Engineer
 * Responsibilities
   * Full-stack development
@@ -47,5 +48,13 @@
   * Testing
 
 # Communication means
+
+`TODO`
+
+# Work process
+
+`TODO`
+
+# Scope
 
 `TODO`

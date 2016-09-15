@@ -1,4 +1,9 @@
 [Customer meetings](https://github.com/BA5S85/health-reporter/wiki/Customer-meetings)
 
-* [1st iteration] (https://github.com/BA5S85/health-reporter/wiki/Project-vision)
+# Project deadlines
+
+* [1st iteration] (https://github.com/BA5S85/health-reporter/wiki/1st-iteration) _19 September_
+* [2nd iteration] _10 October_
+* [3rd iteration] _7 November _
+* [4th iteration] _5 December_
 

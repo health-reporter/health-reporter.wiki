@@ -1,0 +1,14 @@
+# 1st meeting
+
+**Date:** 9th september 2016
+
+**Time:** 10.00 - 11.40 (1 hour 40 minutes)
+
+**Participants:** the client, Anna, Sander
+
+**Via:** Skype call
+
+**Topics discussed:**
+* Project vision
+* Problems with the database structure that the client has proposed
+* `TODO`

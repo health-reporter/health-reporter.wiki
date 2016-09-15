@@ -1,5 +1,5 @@
 ## Customer meetings
-[link](https://github.com/BA5S85/health-reporter/wiki/Customer-meetings)
+[Link to Meetings](https://github.com/BA5S85/health-reporter/wiki/Customer-meetings)
 
 ## Project deadlines
 

@@ -1,6 +1,6 @@
 # 1st meeting
 
-**Date:** 9th september 2016
+**Date:** 09.09.2016
 
 **Time:** 10.00 - 11.40 (1 hour 40 minutes)
 

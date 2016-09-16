@@ -82,8 +82,8 @@ After sharing our proposals, we let our customer give us his feedback. If he fee
 * Developers implement the tasks. After a task has been implemented, the developer marks it as “Resolved” and awaits the verification by the QA.
 * During the development stage, the tests will not be written. Everything will be tested manually. The tests will be written during the regression testing phase.
 * The code will be reviewed throughout the whole development cycle (starting from iteration 2 through iteration 4) by a developer that hasn’t been working on the code being reviewed.
-* Issue verification is done by QAs (Hele-Andra, Kristiina, Sander) after the task has been resolved.
-* Validation is done with the help of our client who gives us his feeback on whether or not our application meets the needs of the end-clients.
+* Verification is done by QAs (Hele-Andra, Kristiina, Sander) after the task has been resolved.
+* Validation is done with the help of our client who gives us his feeback on whether or not our application meets the needs of the end-users.
 
 **When do you consider something ready to be published to the customer for review?**
 

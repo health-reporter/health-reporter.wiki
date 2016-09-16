@@ -99,4 +99,24 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 
 # Scope
 
+## Tasks for the 1st iteration
+
+* Create a repository; **assignee:** Anna, **time estimation:** 5 minutes
+* Create a wiki with a basic structure [[issue](https://github.com/BA5S85/health-reporter/issues/2)]; **assignee:** Anna, **time estimation:** 15 minutes
+* Start an issue tracker; **assignee:** Anna, **time estimation:** 1 minute
+* Write down a project vision [[issue](https://github.com/BA5S85/health-reporter/issues/1)]; **assignee:** Anna, **time estimation:** 30 minutes
+* Write down functional requirements [[issue](https://github.com/BA5S85/health-reporter/issues/3)]; **assignee:** Kristiina, **time estimation:** 12 days
+* Add detailed descriptions to at least two requirements [[issue](https://github.com/BA5S85/health-reporter/issues/4)]; **assignee:** Kristiina, **time estimation:** 3 days
+* Write down non-functional requirements [[issue](https://github.com/BA5S85/health-reporter/issues/5)]; **assignees:** Hele-Andra, Kristiina, **time estimation:** 2 days
+* Create a project plan [[issue](https://github.com/BA5S85/health-reporter/issues/6)]; **assignee:** Anna, **time estimation:** 12 days
+* Have at least five commits in the repository [[issue](https://github.com/BA5S85/health-reporter/issues/7)]; **assignees:** Anna, Hele-Andra, Kristiina, Sander, **time estimation:** 2 days
+* Add links between detailed requirements and tasks in issue tracker [[issue](https://github.com/BA5S85/health-reporter/issues/8)]; **assignees:** Anna, Kristiina, **time estimation:** 2 days
+* Add tasks for the 2nd iteration into the issue tracker [[issue](https://github.com/BA5S85/health-reporter/issues/10)]; **assignees:** Anna, Kristiina, **time estimation:** 2 days
+* Add links between tasks in the issue tracker and code in the repository [[issue](https://github.com/BA5S85/health-reporter/issues/11)]; **assignees:** Anna, Kristiina, **time estimation:** 2 days
+* Create a basic project structure [[issue](https://github.com/BA5S85/health-reporter/issues/12)]; **assignees:** Anna, Hele-Andra, Kristiina, Sander, **time estimation:** 2 days
+* Create a workflow plan [[issue](https://github.com/BA5S85/health-reporter/issues/13)]; **assignees:** Anna, Kristiina, **time estimation:** 2 days
+* Add the times of meetings with the customer [[issue](https://github.com/BA5S85/health-reporter/issues/9)]; **assignee:** Anna, **time estimation:** 30 minutes
+
+## Tasks for the 2nd iteration
+
 `TODO`

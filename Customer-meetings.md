@@ -11,4 +11,5 @@
 **Topics discussed:**
 * Project vision
 * Problems with the database structure that the client has proposed
-* `TODO`
+* Functional requirements
+* Application appearance and responsiveness

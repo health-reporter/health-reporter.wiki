@@ -4,10 +4,11 @@
 
 
 ## Functional requirements:
-CLIENTS part
-
+  
 **System user:**  
 
+_CLIENTS part_ 
+  
 1. shall be able to add new clients to the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system)
 
 2. shall be able to update client information (first and last name, group name, email, gender, date of birth). [Use case](https://github.com/BA5S85/health-reporter/wiki/_Updating-Client-information)
@@ -23,7 +24,8 @@ CLIENTS part
 7.  should see the clients firstName, lastName, groupName, Last Apprisal and Age on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
   
 8. should see clients complete [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups) if he/she clicks on clients name (or row) on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
-
+  
+_APPRAISALS part_
 
 
 

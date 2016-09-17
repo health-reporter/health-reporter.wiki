@@ -39,15 +39,15 @@ _APPRAISALS part_
   
 14. should see the overall ratings for health categories (in percents) on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.  
    
-15. after selecting an appraisal history of some client and clicking on test user should see the rating scale where different colors represent different rating levels (with explanation of color meanings and scores that separate one level from the next)   
+15. after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see the rating scale where different colors represent different rating levels (with explanation of color meanings and scores that separate one level from the next)   
 
-16. after selecting an appraisal history of some client and clicking on test user should see the test score in a scale next to the rating scale (black line)  
+16. after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see the test score in a scale next to the rating scale (black line)  
   
-17. after selecting an appraisal history of some client and clicking on test user should see which age group formula was used to calculate test score and/or rating scale  
+17. after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see which age group formula was used to calculate test score and/or rating scale  
   
-18. after selecting an appraisal history of some client and clicking on test user should see test notes (if available)  
+18. after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see test notes (if available)  
   
-19. shall be able to go back to the clients' table by clicking the 'Clients' button. 
+19. shall be able to go back to the clients' table by clicking the 'Clients' button on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
 
 
   

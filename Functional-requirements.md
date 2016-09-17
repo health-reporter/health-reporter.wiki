@@ -51,9 +51,9 @@ _APPRAISALS part_
   
 _TESTS part_  
   
-20. should see the total number of tests on [“Tests Main”](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view) view.  
+20. should see the total number of tests.
   
-21. must be able to add new tests to the system from the [“Tests Main”](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view) view.    
+21. must be able to add new tests to the system.    
   
 22. shall be able to update tests (all fields except ID field).  
   

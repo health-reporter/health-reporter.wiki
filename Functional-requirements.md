@@ -15,13 +15,13 @@ _CLIENTS part_
 
 3. shall be able to delete clients from the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)
 
-4. shall be able to view their clients on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
+4. shall be able to view their clients on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view.  
  
-5. shall be able to search clients by first name, last name, group name on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)  
+5. shall be able to search clients by first name, last name, group name on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)  
 
-6. should see the total number of clients on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
+6. should see the total number of clients on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view.  
     
-7.  should see the clients firstName, lastName, groupName, Last Apprisal and Age on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
+7.  should see the clients firstName, lastName, groupName, Last Apprisal and Age on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view.  
   
 8. should see clients complete [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups) if he/she clicks on clients name (or row) on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
   

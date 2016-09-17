@@ -10,3 +10,5 @@ CLIENTS part
 
 1. shall be able to add new clients to the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system)
 
+2. shall be able to update client information (first and last name, group name, email, gender, date of birth). [Use case](https://github.com/BA5S85/health-reporter/wiki/_Updating-Client-information)
+

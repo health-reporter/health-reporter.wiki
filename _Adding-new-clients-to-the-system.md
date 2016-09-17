@@ -1,5 +1,5 @@
- **Functional requirement**: System user shall be able to add new clients to the system.  
-[[images/clients.png]]
+ **Functional requirement**: System user shall be able to add new clients to the system.   
+  
 **Precondition**: User is on the „Clients Main Table“ view and has already clicked on the button „New Client“. View „New client“ has opened, where are empty fields:   
 1) First name   
 2) Last name  
@@ -22,5 +22,12 @@ A2) User presses on button „Create“
 A3) New client has not been made, system will tell to the user what required fields he/she forgot to fill in. Next go on with 1).  
 B1) User changes his/her mind and doesn’t want to make a new client.  
 B2) User presses on the button „Back“.  
-
-
+  
+**Related mockups:**  
+  
+[[images/clients.png]]  
+_Picture 1 - “Clients Main Table” view_  
+  
+[[images/newClient.png|width=600px]]   
+_Picture 2 - “New Client” view_  
+  

@@ -1,6 +1,6 @@
 ## Definitions: 
 
-**System user** – by the „system user“ we mean health professional who use this desktop application, there is no authenification.
+**System user** – by the „system user“ we mean health professional who use this desktop application, there is no authenification needed.
 
 
 ## Functional requirements:

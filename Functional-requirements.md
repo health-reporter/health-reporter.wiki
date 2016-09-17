@@ -6,5 +6,5 @@ CLIENTS part
 
 ## System user:  
 
-1. shall be able to add new clients to the system. [Use case](empty)
+1. shall be able to add new clients to the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Use-case-:-Adding-new-clients-to-the-system)
 

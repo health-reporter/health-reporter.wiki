@@ -14,5 +14,3 @@ For example, a user might want to inform clients about the benefits of proper hy
  
 As you can see, the Tests table has two purposes. It defines how tests should be interpreted/evaluated, and (along with the categories and subcategories) helps the software build  more informative and readable reports.
  
-Best Regards,
-Thomas

@@ -1,15 +1,15 @@
-# Clients Table view
+# Clients table view
 [[images/clients.png]]  
   
-# New Client view
+# New client view
 
 [[images/newClient.png|width=600px]]   
   
-# Update Client view
+# Update client view
   
 [[images/update.png|width=600px]]   
   
-# Clients Appraisal History view
+# Clients appraisal history view
   
 [[images/appraisalHistory.png|width=620px]]   
  

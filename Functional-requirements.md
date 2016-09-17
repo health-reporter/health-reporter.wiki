@@ -14,3 +14,10 @@ CLIENTS part
 
 3. shall be able to delete clients from the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)
 
+4. shall be able to view their clients on „Clients Main Table“ view.  
+  
+
+
+
+
+

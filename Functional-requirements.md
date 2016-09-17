@@ -19,9 +19,9 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 [Clients table view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-table-view)
   
 1. A user shall be able to add new clients to the system. [[use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system)] [[issue](https://github.com/BA5S85/health-reporter/issues/15)]
-2. A user shall be able to update client information (first and last name, group name, email, gender, date of birth). [[use case](https://github.com/BA5S85/health-reporter/wiki/_Updating-Client-information)]
-3. A user shall be able to delete clients from the system. [[use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)]
-4. A user shall be able to search clients by first name, last name, group name on Clients table view. [[use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)]
+2. A user shall be able to update client information (first and last name, group name, email, gender, date of birth). [[use case](https://github.com/BA5S85/health-reporter/wiki/_Updating-Client-information)] [[issue](https://github.com/BA5S85/health-reporter/issues/27)]
+3. A user shall be able to delete clients from the system. [[use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)] [[issue](https://github.com/BA5S85/health-reporter/issues/28)]
+4. A user shall be able to search clients by first name, last name, group name on Clients table view. [[use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)] [[issue](https://github.com/BA5S85/health-reporter/issues/29)]
 5. A user should see the total number of clients on Clients table view. [[issue](https://github.com/BA5S85/health-reporter/issues/17)]
 6. A user should see all his/her clients information - first name, last name, group name, last appraisal and age on Clients table view. [[issue](https://github.com/BA5S85/health-reporter/issues/16)]
 7. A user should see clients complete appraisal history if he/she clicks on clients name (or row) on Clients table view.  

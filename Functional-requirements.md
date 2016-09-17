@@ -49,9 +49,9 @@ _APPRAISALS part_
   
 19. shall be able to go back to the clients' table by clicking the 'Clients' button on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
   
-_TESTS part_([View Test mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view) view.  )
+_TESTS part_
   
-20. should see the total number of tests.
+20. should see the total number of tests.([mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
   
 21. must be able to add new tests to the system.    
   

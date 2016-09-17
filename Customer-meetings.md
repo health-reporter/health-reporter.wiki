@@ -13,3 +13,7 @@
 * Problems with the database structure that the client has proposed
 * Functional requirements
 * Application appearance and responsiveness
+
+# Email communication
+* [Letter 1]()
+* [Letter 2]()

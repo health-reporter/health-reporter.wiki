@@ -12,3 +12,5 @@ CLIENTS part
 
 2. shall be able to update client information (first and last name, group name, email, gender, date of birth). [Use case](https://github.com/BA5S85/health-reporter/wiki/_Updating-Client-information)
 
+3. shall be able to delete clients from the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)
+

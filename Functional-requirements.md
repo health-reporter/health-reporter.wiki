@@ -18,7 +18,11 @@ CLIENTS part
  
 5. shall be able to search clients by first name, last name, group name on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)  
 
+6. should see the total number of clients on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
+    
+7.  should see the clients firstName, lastName, groupName, Last Apprisal and Age on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
   
+ 
  
 
 

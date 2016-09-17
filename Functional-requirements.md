@@ -7,7 +7,7 @@
   
 **System user:**  
 
-_CLIENTS part_ 
+     _CLIENTS part_ 
   
 1. shall be able to add new clients to the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system)
 

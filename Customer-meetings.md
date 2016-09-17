@@ -13,7 +13,7 @@
 * Problems with the database structure that the client has proposed
 * Functional requirements
 * Application appearance and responsiveness
-* [Conversation details](https://github.com/BA5S85/health-reporter/wiki/_converastion1)
+* [Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
 
 # Email communication
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)

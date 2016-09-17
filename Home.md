@@ -1,5 +1,5 @@
 # Project deadlines
-[#1](../issues/1)
+
 * [1st iteration] (https://github.com/BA5S85/health-reporter/wiki/1st-iteration) _19 September_
 * [2nd iteration] () _10 October_
 * [3rd iteration] () _7 November_

@@ -28,7 +28,7 @@ B2) User presses on the button „Back“.
 [[images/clients.png]]  
 _Picture 1 - “Clients Main Table” view_  
   
-[[images/newClient.png|width=600px]]   
+[[images/update.png|width=600px]]   
 _Picture 2 - “New Client” view_  
   
 

@@ -49,7 +49,7 @@ _APPRAISALS part_
   
 19. shall be able to go back to the clients' table by clicking the 'Clients' button on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
   
-_TESTS part_  
+_TESTS part_([View Test mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view) view.  )
   
 20. should see the total number of tests.
   

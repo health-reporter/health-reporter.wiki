@@ -28,29 +28,33 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 8. A user should see clients complete appraisal history if he/she clicks on clients name (or row) on Clients table view.  
 
 ## Requirements related to appraisals
+
+[Clients appraisal history view](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-appraisal-history-view)
   
-9. A user shall be able to see client’s full name, age, gender and group name on ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
-10. A user shall be able to add new appraisals of the selected client to the [client’s appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view).
-11. A user shall be able to add new tests into the system from ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
-12. A user shall be able to see user test scores of each test (results are sorted by dates – last date scores are in the beginning of table) on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
-13. A user shall be able to see for each test in which units the measurement/observation was taken on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
-14. A user should see the overall ratings for health categories (in percents) on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
-15. A user after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see the rating scale where different colors represent different rating levels (with explanation of color meanings and scores that separate one level from the next).
-16. A user after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see the test score in a scale next to the rating scale (black line).
-17. A user after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see which age group formula was used to calculate test score and/or rating scale.
-18. A user after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see test notes (if available).
-19. A user shall be able to go back to the clients' table by clicking the 'Clients' button on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
+9. A user shall be able to see client’s full name, age, gender and group name on Clients appraisal history view.
+10. A user shall be able to add new appraisals of the selected client to the Clients appraisal history view.
+11. A user shall be able to add new tests into the system from Clients appraisal history view.
+12. A user shall be able to see user test scores of each test (results are sorted by dates – last date scores are in the beginning of table) on the Clients appraisal history view.
+13. A user shall be able to see for each test in which units the measurement/observation was taken on the Clients appraisal history view.
+14. A user should see the overall ratings for health categories (in percents) on the Clients appraisal history view.
+15. A user after selecting an appraisal history of some client and clicking on test user should see the rating scale where different colors represent different rating levels (with explanation of color meanings and scores that separate one level from the next).
+16. A user after selecting an appraisal history of some client and clicking on test user should see the test score in a scale next to the rating scale (the bold black line).
+17. A user after selecting an appraisal history of some client and clicking on test user should see which age group formula was used to calculate test score and/or rating scale.
+18. A user after selecting an appraisal history of some client and clicking on test user should see test notes (if available).
+19. A user shall be able to go back to the clients' table by clicking the 'Clients' button on the Clients appraisal history view.
   
 ## Requirements related to tests
+
+[Tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#tests-view)
   
-20. A user should see the total number of tests. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
-21. A user must be able to add new tests to the system. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))    
-22. A user shall be able to update tests (all fields except ID field). ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))  
-23. A user shall be able to delete tests. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
-24. A user shall be able to view their tests. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
-25. A user shall be able to search tests by name. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
-26. A user shall be able to enter formulas to compute additional health indicators. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
-27. A user shall be able to see all the tests that belog under the category that user has clicked on. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
+20. A user should see the total number of tests.
+21. A user must be able to add new tests to the system.
+22. A user shall be able to update tests (all fields except ID field).
+23. A user shall be able to delete tests.
+24. A user shall be able to view their tests.
+25. A user shall be able to search tests by name.
+26. A user shall be able to enter formulas to compute additional health indicators.
+27. A user shall be able to see all the tests that belog under the category that user has clicked on.
 
 ## Requirements related to presets
 

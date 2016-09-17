@@ -68,6 +68,31 @@ _TESTS part_
 27. shall be able to see all the tests that belog under the category that user has clicked on. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
 
 
+_PRESETS PART_
+
+A ‘preset’ lets users quickly choose a group of tests for a new client.  
+
+28. shall be able to add presets to the system.  
+
+29. shall be able to add new tests to the preset (update).  
+
+30. shall be able to delete presets.  
+
+31. shall be able to view presets.  
+
+**System :** 
+
+1. interface must be in English.  
+
+2. colors should be neutraal, conservative.  
+
+3. Must support keyboard and mouse.  
+
+4. Automatically calcluates health indicators if user enters formula.  
+
+5. System should ask confirmation before the delete action.  
+
+6. Should keep records of dates and user names if they are updated.  
 
 
 

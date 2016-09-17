@@ -12,7 +12,7 @@
 # Clients appraisal history view
   
 [[images/appraisalHistory.png|width=620px]]   
- 
+  
 # Tests view
   
 [[images/tests.png|width=620px]]   

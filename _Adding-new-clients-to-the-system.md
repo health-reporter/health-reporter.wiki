@@ -1,6 +1,4 @@
-# Adding new clients to the system.  
-
-**Functional requirement**: System user shall be able to add new clients to the system.  
+ **Functional requirement**: System user shall be able to add new clients to the system.  
   
 **Precondition**: User is on the „Clients Main Table“ view and has already clicked on the button „New Client“. View „New client“ has opened, where are empty fields:   
 1) First name   

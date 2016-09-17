@@ -15,7 +15,11 @@ CLIENTS part
 3. shall be able to delete clients from the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)
 
 4. shall be able to view their clients on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
+ 
+5. shall be able to search clients by first name, last name, group name on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)  
+
   
+ 
 
 
 

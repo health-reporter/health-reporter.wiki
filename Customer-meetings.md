@@ -14,6 +14,8 @@
 * Functional requirements
 * Application appearance and responsiveness
 
+* [Conversation details](https://github.com/BA5S85/health-reporter/wiki/_converastion1)
+
 # Email communication
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)
 * [Letter 2](https://github.com/BA5S85/health-reporter/wiki/_Letter-2)

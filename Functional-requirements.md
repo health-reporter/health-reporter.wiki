@@ -23,7 +23,7 @@ _CLIENTS part_
     
 7.  should see the clients firstName, lastName, groupName, Last Apprisal and Age on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view.  
   
-8. should see clients complete [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups) if he/she clicks on clients name (or row) on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups)" view.  
+8. should see clients complete [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) if he/she clicks on clients name (or row) on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view.  
   
 _APPRAISALS part_
 

@@ -22,7 +22,14 @@ A2) User presses on button „Update“
 A3) Update has not been made, system will tell to the user what kind of required fields he/she forgot to fill in. Next go on with 1).  
 B1) User changes his/her mind and doesn’t want to make any updates.  
 B2) User presses on the button „Back“.  
-
-Related mockups:
+  
+**Related mockups:**  
+  
+[[images/clients.png]]  
+_Picture 1 - “Clients Main Table” view_  
+  
+[[images/newClient.png|width=600px]]   
+_Picture 2 - “New Client” view_  
+  
 
 

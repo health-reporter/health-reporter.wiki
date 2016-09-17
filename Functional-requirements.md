@@ -25,7 +25,13 @@ _CLIENTS part_
   
 8. should see clients complete [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) if he/she clicks on clients name (or row) on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view.  
   
-_APPRAISALS part_
+_APPRAISALS part_  
+  
+9. shall be able to see client’s full name, age, gender and group name on ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.  
+  
+10. shall be able to add new appraisals of the selected client to the [client’s appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view).  
+
+
 
   
 

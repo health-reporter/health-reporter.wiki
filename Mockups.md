@@ -1,7 +1,7 @@
-* # _Picture 1 - “Clients Main Table” view_  
+* #_Picture 1 - “Clients Main Table” view_  
 [[images/clients.png]]  
   
-* # _Picture 2 - “New Client” view_  
+* #_Picture 2 - “New Client” view_  
 
 [[images/newClient.png|width=600px]]   
   

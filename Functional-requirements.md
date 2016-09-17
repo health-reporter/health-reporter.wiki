@@ -1,1 +1,9 @@
-Functional requirements go here
+**Definitions**: 
+
+System user – by the „system user“ we mean health professional  who use this desktop application. There is no autentification in this system, but the system needs to keep records of dates and user names if something is updated, because many people can use same computer and then it’s important to know who updated something.
+
+CLIENTS part
+
+System user:
+1. shall be able to add new clients to the system. [Use case](empty)
+

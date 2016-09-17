@@ -23,7 +23,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 3. A user shall be able to delete clients from the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)
 4. A user shall be able to search clients by first name, last name, group name on Clients table view. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)
 5. A user should see the total number of clients on Clients table view.   
-6. A user should see the client's first name, last name, group name, last apprisal and age on Clients table view.  
+6. A user should see all his/her clients information - first name, last name, group name, last appraisal and age on Clients table view.  
 7. A user should see clients complete appraisal history if he/she clicks on clients name (or row) on Clients table view.  
 
 ## Requirements related to appraisals

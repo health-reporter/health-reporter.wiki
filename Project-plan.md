@@ -144,4 +144,62 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 
 ## Tasks for the 2nd iteration
 
-`TODO`
+**Create a basic Clients table view layout** [[issue](https://github.com/BA5S85/health-reporter/issues/14)]
+* Assignee: Kristiina
+* Time estimation: `TODO`
+
+**Implement adding new clients in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/15)]
+* Assignee: Sander
+* Time estimation: `TODO`
+
+**Implement showing clients' information in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/16)]
+* Assignee: Anna
+* Time estimation: `TODO`
+
+**Implement showing total number of clients in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/17)]
+* Assignee: Hele-Andra
+* Time estimation: `TODO`
+
+**Create a basic layout for the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/18)]
+* Assignee: Kristiina
+* Time estimation: `TODO`
+
+**Implement showing clients' info in the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
+* Assignee: Sander
+* Time estimation: `TODO`
+
+**Implement going back to the clients' table in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
+* Assignee: Anna
+* Time estimation: `TODO`
+
+**Create a basic layout for the New client and Update client view** [[issue](https://github.com/BA5S85/health-reporter/issues/21)]
+* Assignee: Kristiina
+* Time estimation: `TODO`
+
+**Create a basic layout for the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/22)]
+* Assignee: Kristiina
+* Time estimation: `TODO`
+
+**Implement adding new tests from the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
+* Assignee: Sander
+* Time estimation: `TODO`
+
+**Implement adding new tests from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/24)]
+* Assignee: Sander
+* Time estimation: `TODO`
+
+**Implement showing the total number of tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/25)]
+* Assignee: Hele-Andra
+* Time estimation: `TODO`
+
+**Implement showing tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
+* Assignee: Anna
+* Time estimation: `TODO`
+
+**Implement updating client information in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/27)]
+* Assignee: Hele-Andra
+* Time estimation: `TODO`
+
+**Implement deleting a client in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/28)]
+* Assignee: Sander
+* Time estimation: `TODO`

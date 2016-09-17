@@ -25,7 +25,7 @@ _CLIENTS part_
   
 8. should see clients complete [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) if he/she clicks on clients name (or row) on "[Clients Main Table](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-1---clients-main-table-view)" view.  
   
-     APPRAISALS part
+     _APPRAISALS part_
   
 9. shall be able to see client’s full name, age, gender and group name on ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.  
   
@@ -49,7 +49,7 @@ _CLIENTS part_
   
 19. shall be able to go back to the clients' table by clicking the 'Clients' button on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
   
-_TESTS part_
+     _TESTS part_
   
 20. should see the total number of tests. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
   
@@ -68,7 +68,7 @@ _TESTS part_
 27. shall be able to see all the tests that belog under the category that user has clicked on. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
 
 
-_PRESETS PART_
+     _PRESETS PART_
 
 A ‘preset’ lets users quickly choose a group of tests for a new client.  
 

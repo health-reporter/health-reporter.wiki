@@ -1,19 +1,19 @@
-###_Picture 1 - “Clients Main Table” view_  
+# Clients Table view
 [[images/clients.png]]  
   
-###_Picture 2 - “New Client” view_  
+# New Client view
 
 [[images/newClient.png|width=600px]]   
   
-###  _Picture 3 - “Update Client” view_ 
+# Update Client view
   
 [[images/update.png|width=600px]]   
   
-### _Picture 4 - “Clients Appraisal history” view_ 
+# Clients Appraisal History view
   
 [[images/appraisalHistory.png|width=620px]]   
  
-### _Picture 5 - “Tests Main” view_  
+# Tests view
   
 [[images/tests.png|width=620px]]   
 

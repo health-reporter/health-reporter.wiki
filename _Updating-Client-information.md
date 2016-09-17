@@ -29,7 +29,7 @@ B2) User presses on the button „Back“.
 _Picture 1 - “Clients Main Table” view_  
   
 [[images/update.png|width=600px]]   
-Picture 2 - “Update Client” view
+_Picture 2 - “Update Client” view_
   
 
 

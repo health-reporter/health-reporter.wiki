@@ -68,9 +68,7 @@
 27. shall be able to see all the tests that belog under the category that user has clicked on. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
 
 
-     _PRESETS PART_
-
-A ‘preset’ lets users quickly choose a group of tests for a new client.  
+     _PRESETS PART_ - A ‘preset’ lets users quickly choose a group of tests for a new client.  
 
 28. shall be able to add presets to the system.  
 

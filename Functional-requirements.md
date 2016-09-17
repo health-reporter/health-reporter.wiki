@@ -48,9 +48,26 @@ _APPRAISALS part_
 18. after selecting an [appraisal history](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) of some client and clicking on test user should see test notes (if available)  
   
 19. shall be able to go back to the clients' table by clicking the 'Clients' button on the ["Clients Appraisal History"](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-4---clients-appraisal-history-view) view.
-
-
   
+_TESTS part_  
+  
+20. should see the total number of tests on “Tests Main” view.  
+  
+21. must be able to add new tests to the system.  
+  
+22. shall be able to update tests (all fields except ID field).  
+  
+23. shall be able to delete tests.  
+  
+24. shall be able to view their tests.  
+  
+25. shall be able to search tests by name.  
+  
+26. shall be able to enter formulas to compute additional health indicators.  
+  
+27. shall be able to see all the tests that belog under the category that user has clicked on.  
+
+
 
 
 

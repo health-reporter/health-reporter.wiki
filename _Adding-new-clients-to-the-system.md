@@ -1,5 +1,13 @@
- **Functional requirement**: System user shall be able to add new clients to the system.  
-[[images/clients.png]]
+ **Functional requirement**: System user shall be able to add new clients to the system.   
+
+**Related mockups:**  
+  
+[[images/clients.png]]  
+_Picture 1 - “Clients Main Table” view_  
+  
+[[images/newClient.png|width=600px]]   
+_Picture 2 - “New Client” view_  
+  
 **Precondition**: User is on the „Clients Main Table“ view and has already clicked on the button „New Client“. View „New client“ has opened, where are empty fields:   
 1) First name   
 2) Last name  

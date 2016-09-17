@@ -51,21 +51,21 @@ _APPRAISALS part_
   
 _TESTS part_
   
-20. should see the total number of tests.([mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
+20. should see the total number of tests. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
   
-21. must be able to add new tests to the system.    
+21. must be able to add new tests to the system. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))    
   
-22. shall be able to update tests (all fields except ID field).  
+22. shall be able to update tests (all fields except ID field). ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))  
   
-23. shall be able to delete tests.  
+23. shall be able to delete tests. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
   
-24. shall be able to view their tests.  
+24. shall be able to view their tests. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))
   
-25. shall be able to search tests by name.  
+25. shall be able to search tests by name. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view))  
   
-26. shall be able to enter formulas to compute additional health indicators.  
+26. shall be able to enter formulas to compute additional health indicators. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
   
-27. shall be able to see all the tests that belog under the category that user has clicked on.  
+27. shall be able to see all the tests that belog under the category that user has clicked on. ([See tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#picture-5---tests-main-view)) 
 
 
 

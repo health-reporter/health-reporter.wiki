@@ -18,7 +18,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 
 [Clients table view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-table-view)
   
-1. A user shall be able to add new clients to the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system) #13
+1. A user shall be able to add new clients to the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system) 
 2. A user shall be able to update client information (first and last name, group name, email, gender, date of birth). [Use case](https://github.com/BA5S85/health-reporter/wiki/_Updating-Client-information)
 3. A user shall be able to delete clients from the system. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Deleting-clients)
 4. A user shall be able to search clients by first name, last name, group name on Clients table view. [Use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)

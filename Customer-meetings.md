@@ -15,5 +15,5 @@
 * Application appearance and responsiveness
 
 # Email communication
-* [Letter 1]()
-* [Letter 2]()
+* [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)
+* [Letter 2](https://github.com/BA5S85/health-reporter/wiki/_Letter-2)

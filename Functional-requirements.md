@@ -36,10 +36,10 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 12. A user shall be able to see user test scores of each test (results are sorted by dates – last date scores are in the beginning of table) on the Clients appraisal history view.
 13. A user shall be able to see for each test in which units the measurement/observation was taken on the Clients appraisal history view.
 14. A user should see the overall ratings for health categories (in percents) on the Clients appraisal history view.
-15. A user after selecting an appraisal history of some client and clicking on test user should see the rating scale where different colors represent different rating levels (with explanation of color meanings and scores that separate one level from the next).
-16. A user after selecting an appraisal history of some client and clicking on test user should see the test score in a scale next to the rating scale (the bold black line).
-17. A user after selecting an appraisal history of some client and clicking on test user should see which age group formula was used to calculate test score and/or rating scale.
-18. A user after selecting an appraisal history of some client and clicking on test user should see test notes (if available).
+15. A user after selecting an appraisal history of some client and clicking on test should see the rating scale where different colors represent different rating levels (with explanation of color meanings and scores that separate one level from the next).
+16. A user after selecting an appraisal history of some client and clicking on test should see the test score in a scale next to the rating scale (the bold black line).
+17. A user after selecting an appraisal history of some client and clicking on test should see which age group formula was used to calculate test score and/or rating scale.
+18. A user after selecting an appraisal history of some client and clicking on test should see test notes (if available).
 19. A user shall be able to go back to the clients' table by clicking the 'Clients' button on the Clients appraisal history view. [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
   
 ## Requirements related to tests

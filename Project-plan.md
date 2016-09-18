@@ -214,6 +214,10 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Sander
 * Time estimation: 2 hours
 
+**Create a layout for the New appraisal view**
+* Assignee: Kristiina
+* Time estimation: 24 hours
+
 **Implement adding new appraisals to the database**
 * Assignee: Sander
 * Time estimation: 6 hours

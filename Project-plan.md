@@ -100,43 +100,43 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 
 **Write down functional requirements** [[issue](https://github.com/BA5S85/health-reporter/issues/3)]
 * Assignee: Kristiina
-* Time estimation: 12 days
+* Time estimation: 36 hours
 
 **Add detailed descriptions to at least two requirements** [[issue](https://github.com/BA5S85/health-reporter/issues/4)]'
 * Assignee: Kristiina
-* Time estimation: 3 days
+* Time estimation: 8 hours
 
 **Write down non-functional requirements** [[issue](https://github.com/BA5S85/health-reporter/issues/5)]
 * Assignees: Hele-Andra, Kristiina
-* Time estimation: 2 days
+* Time estimation: 4 hours
 
 **Create a project plan** [[issue](https://github.com/BA5S85/health-reporter/issues/6)]
 * Assignee: Anna
-* Time estimation: 12 days
+* Time estimation: 36 hours
 
 **Have at least five commits in the repository** [[issue](https://github.com/BA5S85/health-reporter/issues/7)]
 * Assignees: Anna, Hele-Andra, Kristiina, Sander
-* Time estimation: 2 days
+* Time estimation: 8 hours
 
 **Add links between detailed requirements and tasks in issue tracker** [[issue](https://github.com/BA5S85/health-reporter/issues/8)]
 * Assignees: Anna, Kristiina
-* Time estimation: 2 days
+* Time estimation: 1 hour
 
 **Add tasks for the 2nd iteration into the issue tracker** [[issue](https://github.com/BA5S85/health-reporter/issues/10)]
 * Assignees: Anna, Kristiina
-* Time estimation: 2 days
+* Time estimation: 2 hours
 
 **Add links between tasks in the issue tracker and code in the repository** [[issue](https://github.com/BA5S85/health-reporter/issues/11)]
 * Assignees: Anna, Kristiina
-* Time estimation: 2 days
+* Time estimation: 8 hours
 
 **Create a basic project structure** [[issue](https://github.com/BA5S85/health-reporter/issues/12)]
 * Assignees: Anna, Hele-Andra, Kristiina, Sander
-* Time estimation: 2 days
+* Time estimation: 8 hours
 
 **Create a workflow plan** [[issue](https://github.com/BA5S85/health-reporter/issues/13)]
 * Assignees: Anna, Kristiina
-* Time estimation: 2 days
+* Time estimation: 4 hours
 
 **Add the times of meetings with the customer** [[issue](https://github.com/BA5S85/health-reporter/issues/9)]
 * Assignee: Anna
@@ -144,62 +144,154 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 
 ## Tasks for the 2nd iteration
 
+**Create a database** [[issue](https://github.com/BA5S85/health-reporter/issues/30)]
+* Assignee: Sander
+* Time estimation: 8 hours
+
+**Set up a CI environment** [[issue](https://github.com/BA5S85/health-reporter/issues/31)]
+* Assignee: Anna
+* Time estimation: 12 hours
+
 **Create a basic Clients table view layout** [[issue](https://github.com/BA5S85/health-reporter/issues/14)]
 * Assignee: Kristiina
-* Time estimation: `TODO`
+* Time estimation: 2 hours
 
 **Implement adding new clients in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/15)]
 * Assignee: Sander
-* Time estimation: `TODO`
+* Time estimation: 4 hours
 
 **Implement showing clients' information in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/16)]
 * Assignee: Anna
-* Time estimation: `TODO`
+* Time estimation: 2 hours
 
 **Implement showing total number of clients in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/17)]
 * Assignee: Hele-Andra
-* Time estimation: `TODO`
+* Time estimation: 1 hour
 
 **Create a basic layout for the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/18)]
 * Assignee: Kristiina
-* Time estimation: `TODO`
+* Time estimation: 8 hours
 
 **Implement showing clients' info in the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
 * Assignee: Sander
-* Time estimation: `TODO`
+* Time estimation: 2 hours
 
 **Implement going back to the clients' table in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
 * Assignee: Anna
-* Time estimation: `TODO`
+* Time estimation: 1 hour
 
 **Create a basic layout for the New client and Update client view** [[issue](https://github.com/BA5S85/health-reporter/issues/21)]
 * Assignee: Kristiina
-* Time estimation: `TODO`
+* Time estimation: 4 hours
 
 **Create a basic layout for the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/22)]
 * Assignee: Kristiina
-* Time estimation: `TODO`
+* Time estimation: 8 hours
 
 **Implement adding new tests from the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
 * Assignee: Sander
-* Time estimation: `TODO`
+* Time estimation: 8 hours
 
 **Implement adding new tests from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/24)]
 * Assignee: Sander
-* Time estimation: `TODO`
+* Time estimation: 2 hours
 
 **Implement showing the total number of tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/25)]
 * Assignee: Hele-Andra
-* Time estimation: `TODO`
+* Time estimation: 1 hour
 
 **Implement showing tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
 * Assignee: Anna
-* Time estimation: `TODO`
+* Time estimation: 8 hours
+
+## Tasks for the 3rd iteration
 
 **Implement updating client information in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/27)]
 * Assignee: Hele-Andra
-* Time estimation: `TODO`
+* Time estimation: 4 hours
 
 **Implement deleting a client in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/28)]
 * Assignee: Sander
-* Time estimation: `TODO`
+* Time estimation: 2 hours
+
+**Implement adding new appraisals to the database**
+* Assignee: Sander
+* Time estimation: 6 hours
+
+**Implement showing test scores for each test in the appraisal in the Clients appraisal history view**
+* Assignee: Hele-Andra
+* Time estimation: 4 hours
+
+**Implement showing the units of the measurements in the Clients appraisal history view**
+* Assignee: Anna
+* Time estimation: 4 hours
+
+**Implement showing client's complete appraisal history**
+* Assignee: Sander
+* Time estimation: 8 hours
+
+**Implement updating of tests in the Tests view**
+* Assignee: Kristiina
+* Time estimation: 4 hours
+
+**Implement deleting of tests in the Tests view**
+* Assignee: Hele-Andra
+* Time estimation: 2 hours
+
+**Implement showing test categories and subcategories in the Tests view**
+* Assignee: Kristiina
+* Time estimation: 4 hours
+
+**Create a basic layout for adding a new preset**
+* Assignee: Anna
+* Time estimation: 8 hours
+
+**Implement adding new presets**
+* Assignee: Sander
+* Time estimation: 4 hours
+
+**Implement updating presets**
+* Assignee: Hele-Andra
+* Time estimation: 4 hours
+
+**Implement deleting presets**
+* Assignee: Hele-Andra
+* Time estimation: 2 hours
+
+**Implement viewing presets**
+* Assignee: Kristiina
+* Time estimation: 16 hours
+
+## Tasks for the 4th iteration
+
+**Implement searching for clients** [[issue](https://github.com/BA5S85/health-reporter/issues/29)]
+* Assignee: Sander
+* Time estimation: 16 hours
+
+**Implement showing the overall ratings for health categories (in percents) in the Clients appraisal history view**
+* Assignee: Hele-Andra
+* Time estimation: 8 hours
+
+**Implement showing rating scales with different colors and explanations of the colors in the Clients appraisal history view**
+* Assignee: Anna
+* Time estimation: 24 hours
+
+**Implement showing a client's test score as a bold black line above the colorful scale in the Clients appraisal history**
+* Assignee: Anna
+* Time estimation: 4 hours
+
+**Implement showing a client's age range above the colorful scale in the Clients appraisal history**
+* Assignee: Kristiina
+* Time estimation: 2 hours
+
+**Implement showing notes for tests in the Clients appraisal history**
+* Assignee: Hele-Andra
+* Time estimation: 8 hours
+
+**Implement searching tests by name in the Tests view**
+* Assignee: Sander
+* Time estimation: 8 hours
+
+**Implement adding formulas to tests**
+* Assignee: Kristiina
+* Time estimation: 36 hours

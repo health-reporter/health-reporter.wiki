@@ -102,7 +102,7 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Kristiina
 * Time estimation: 36 hours
 
-**Add detailed descriptions to at least two requirements** [[issue](https://github.com/BA5S85/health-reporter/issues/4)]'
+**Add detailed descriptions to at least two requirements** [[issue](https://github.com/BA5S85/health-reporter/issues/4)]
 * Assignee: Kristiina
 * Time estimation: 8 hours
 
@@ -176,7 +176,7 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Sander
 * Time estimation: 2 hours
 
-**Implement going back to the clients' table in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
+**Implement going back to the clients' table from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
 * Assignee: Anna
 * Time estimation: 1 hour
 

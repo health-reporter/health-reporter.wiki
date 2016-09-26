@@ -1,4 +1,4 @@
-**An email from client**
+Hi Anna and Kaarel,
 
 I think one of you asked to see the actual test data that I use now, so I’ve compiled a list. For tests with ratings, I’ve only included the data for one age range, and one gender.
  
@@ -12,5 +12,7 @@ For example, a user might want to inform clients about the benefits of proper hy
  
 Regarding Rich text: test notes don’t need to be formatted; but users would greatly welcome the ability to format these blocks of standard information - bold, italic, alignment - as well as to insert images.
  
-As you can see, the Tests table has two purposes. It defines how tests should be interpreted/evaluated, and (along with the categories and subcategories) helps the software build  more informative and readable reports.
+As you can see, the Tests table has two purposes. It defines how tests should be interpreted/evaluated, and (along with the categories and subcategories) helps the software build more informative and readable reports.
  
+Best Regards,
+Thomas

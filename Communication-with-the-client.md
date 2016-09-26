@@ -18,9 +18,18 @@
 * [Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
 
 # Emails from the client
+
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)
 * [Letter 2](https://github.com/BA5S85/health-reporter/wiki/_Letter-2)
 * [Letter 3](https://github.com/BA5S85/health-reporter/wiki/_Letter-3)
 * [Letter 4](https://github.com/BA5S85/health-reporter/wiki/_Letter-4)
 * [Letter 5](https://github.com/BA5S85/health-reporter/wiki/_Letter-5)
 * [Letter 6](https://github.com/BA5S85/health-reporter/wiki/_Letter-6)
+
+# Skype conversations
+
+* [September 9, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-9,-2016)
+* [September 14, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-14,-2016)
+* [September 16, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-16,-2016)
+* [September 17, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-17,-2016)
+* [September 18, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-18,-2016)

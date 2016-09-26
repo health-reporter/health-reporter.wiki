@@ -1,4 +1,6 @@
-# 1st meeting
+# Meetings
+
+## 1st meeting
 
 **Date:** 09.09.2016
 
@@ -15,7 +17,7 @@
 * Application appearance and responsiveness
 * [Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
 
-# Email communication
+# Emails from the client
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)
 * [Letter 2](https://github.com/BA5S85/health-reporter/wiki/_Letter-2)
 * [Letter 3](https://github.com/BA5S85/health-reporter/wiki/_Letter-3)

@@ -10,7 +10,7 @@ Finally, anything that users might want to include in a report must be available
  
 For example, a user might want to inform clients about the benefits of proper hydration. Users should be able to record this block of RICH text (perhaps with an image) once, then just select it when needed, just like a test.
  
-* Regarding Rich text: test notes don’t need to be formatted; but users would greatly welcome the ability to format these blocks of standard information - bold, italic, alignment - as well as to insert images.
+Regarding Rich text: test notes don’t need to be formatted; but users would greatly welcome the ability to format these blocks of standard information - bold, italic, alignment - as well as to insert images.
  
 As you can see, the Tests table has two purposes. It defines how tests should be interpreted/evaluated, and (along with the categories and subcategories) helps the software build  more informative and readable reports.
  

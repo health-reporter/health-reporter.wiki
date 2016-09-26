@@ -18,3 +18,7 @@
 # Email communication
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)
 * [Letter 2](https://github.com/BA5S85/health-reporter/wiki/_Letter-2)
+* [Letter 3](https://github.com/BA5S85/health-reporter/wiki/_Letter-3)
+* [Letter 4](https://github.com/BA5S85/health-reporter/wiki/_Letter-4)
+* [Letter 5](https://github.com/BA5S85/health-reporter/wiki/_Letter-5)
+* [Letter 6](https://github.com/BA5S85/health-reporter/wiki/_Letter-6)

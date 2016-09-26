@@ -1,4 +1,4 @@
-**An email from client**
+Anna and Kaarel:
 
 Your groups will be producing software that has the same functionality, and generates the same data, with one exception: the Windows app creates tests; the Android app imports tests from the Windows app, via the web service. On phones, I felt that managing tests would be too awkward. (But I could easily be wrong about that.)
  
@@ -129,3 +129,5 @@ Some tests/measurements (like skinfolds) should be done 3 times to ensure accura
 
 updated (data/time)
 uploaded (data/time)
+
+Good luck!

@@ -6,4 +6,4 @@
 * [4th iteration] () _5 December_
 
 # Other
-* [Customer meetings](https://github.com/BA5S85/health-reporter/wiki/Customer-meetings)
+* [Communication with the client](https://github.com/BA5S85/health-reporter/wiki/Communication-with-the-client)

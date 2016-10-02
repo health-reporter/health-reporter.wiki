@@ -15,7 +15,8 @@
 * Problems with the database structure that the client has proposed
 * Functional requirements
 * Application appearance and responsiveness
-* [Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
+
+[Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
 
 # Emails from the client
 

@@ -3,11 +3,11 @@
 ## Anna
 **Roles**
 
-Communication Manager, Project Manager, Full-Stack Developer, QA Automation Engineer
+Communication Manager, Project Manager, Full-Stack Developer
 
 **Responsibilities**
 
-Team's internal and external communication, project plan, issue tracker management, wiki management, full-stack development, CI environment management
+Team's internal and external communication, project plan, issue tracker management, wiki management, full-stack development
 
 ## Hele-Andra
 **Roles**
@@ -149,7 +149,7 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Time estimation: 8 hours
 
 **Set up a CI environment** [[issue](https://github.com/BA5S85/health-reporter/issues/31)]
-* Assignee: Anna
+* Assignee: Sander
 * Time estimation: 12 hours
 
 **Create a basic Clients table view layout** [[issue](https://github.com/BA5S85/health-reporter/issues/14)]
@@ -201,7 +201,7 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Time estimation: 1 hour
 
 **Implement showing tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
-* Assignee: Anna
+* Assignee: Hele-Andra
 * Time estimation: 8 hours
 
 ## Tasks for the 3rd iteration

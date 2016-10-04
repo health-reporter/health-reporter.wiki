@@ -22,7 +22,7 @@
 * Assignee: Hele-Andra
 * Time estimation: 8 hours
 
-## Tests view
+## Tests
 
 **Implement searching tests by name in the Tests view**
 * Assignee: Sander

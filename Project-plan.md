@@ -3,38 +3,38 @@
 ## Anna
 **Roles**
 
-Communication Manager, Project Manager, Full-Stack Developer
+Communication Manager, Project Manager, QA Engineer
 
 **Responsibilities**
 
-Team's internal and external communication, project plan, issue tracker management, wiki management, full-stack development
+Team's internal and external communication, project plan, issue tracker management, wiki management, testing
 
 ## Hele-Andra
 **Roles**
 
-System Analyst, Project Manager, Full-Stack Developer, QA Engineer
+System Analyst, Full-Stack Developer, QA Engineer
 
 **Responsibilities**
 
-Requirements, wiki management, full-stack development, testing
+Requirements, full-stack development, testing
 
 ## Kristiina
 **Roles**
 
-System Analyst, Project Manager, Full-Stack Developer, QA Engineer
+System Analyst, Full-Stack Developer, QA Engineer
 
 **Responsibilities**
 
-Requirements, wiki management, issue tracker management, full-stack development, testing
+Requirements, issue tracker management, full-stack development, testing
 
 ## Sander
 **Roles**
 
-Full-Stack Developer, Server Administrator, QA Automation Engineer, QA Engineer
+Database Designer, Full-Stack Developer, QA Automation Engineer, QA Engineer
 
 **Responsibilities**
 
-Full-stack development, server management, CI environment management, testing
+Data model design, full-stack development, CI environment management, testing
 
 # Communication means
 

@@ -18,6 +18,22 @@
 
 [Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
 
+## 2nd meeting
+
+**Date:** ??.10.2016
+
+**Time:** ??.?? - ??.?? (?? hour ?? minutes)
+
+**Participants:** the client, the whole team
+
+**Via:** personally (at Liivi 2, Tartu)
+
+**Topics discussed:**
+* ??
+* ??
+
+[Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
+
 # Emails from the client
 
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)

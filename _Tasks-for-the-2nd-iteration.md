@@ -38,6 +38,10 @@
 * Assignee: Hele-Andra
 * Time estimation: 1 hour
 
+**Implement updating client information in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/27)]
+* Assignee: Kristiina
+* Time estimation: 4 hours
+
 **Implement deleting a client in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/28)]
 * Assignee: Kristiina
 * Time estimation: 2 hours

@@ -144,6 +144,22 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 
 ## Tasks for the 2nd iteration
 
+**Write down at least 75% of the functional requirements in the detailed form** [[issue](https://github.com/health-reporter/health-reporter/issues/35)]
+* Assignee: Hele-Andra, Kristiina
+* Time estimation: 8 hours
+
+**Write down release notes for the second iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/36)]
+* Assignee: Anna
+* Time estimation: 4 hours
+
+**Describe a CI environment in wiki** [[issue](https://github.com/health-reporter/health-reporter/issues/37)]
+* Assignee: Anna, Sander
+* Time estimation: 1 hour
+
+**Describe a build process and deployment in wiki** [[issue](https://github.com/health-reporter/health-reporter/issues/38)]
+* Assignee: Anna
+* Time estimation: 1 hour
+
 **Create a database** [[issue](https://github.com/BA5S85/health-reporter/issues/30)]
 * Assignee: Sander
 * Time estimation: 8 hours
@@ -168,18 +184,6 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Hele-Andra
 * Time estimation: 1 hour
 
-**Create a basic layout for the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/18)]
-* Assignee: Kristiina
-* Time estimation: 8 hours
-
-**Implement showing clients' info in the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
-* Assignee: Sander
-* Time estimation: 2 hours
-
-**Implement going back to the clients' table from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
-* Assignee: Anna
-* Time estimation: 1 hour
-
 **Create a basic layout for the New client and Update client view** [[issue](https://github.com/BA5S85/health-reporter/issues/21)]
 * Assignee: Kristiina
 * Time estimation: 4 hours
@@ -192,10 +196,6 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Sander
 * Time estimation: 8 hours
 
-**Implement adding new tests from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/24)]
-* Assignee: Sander
-* Time estimation: 2 hours
-
 **Implement showing the total number of tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/25)]
 * Assignee: Hele-Andra
 * Time estimation: 1 hour
@@ -205,6 +205,22 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Time estimation: 8 hours
 
 ## Tasks for the 3rd iteration
+
+**Create a basic layout for the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/18)]
+* Assignee: Kristiina
+* Time estimation: 8 hours
+
+**Implement showing clients' info in the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
+* Assignee: Sander
+* Time estimation: 2 hours
+
+**Implement going back to the clients' table from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
+* Assignee: Anna
+* Time estimation: 1 hour
+
+**Implement adding new tests from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/24)]
+* Assignee: Sander
+* Time estimation: 2 hours
 
 **Implement updating client information in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/27)]
 * Assignee: Hele-Andra
@@ -246,26 +262,6 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Kristiina
 * Time estimation: 4 hours
 
-**Create a basic layout for adding a new preset**
-* Assignee: Anna
-* Time estimation: 8 hours
-
-**Implement adding new presets**
-* Assignee: Sander
-* Time estimation: 4 hours
-
-**Implement updating presets**
-* Assignee: Hele-Andra
-* Time estimation: 4 hours
-
-**Implement deleting presets**
-* Assignee: Hele-Andra
-* Time estimation: 2 hours
-
-**Implement viewing presets**
-* Assignee: Kristiina
-* Time estimation: 16 hours
-
 ## Tasks for the 4th iteration
 
 **Implement searching for clients** [[issue](https://github.com/BA5S85/health-reporter/issues/29)]
@@ -299,3 +295,23 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 **Implement adding formulas to tests**
 * Assignee: Kristiina
 * Time estimation: 36 hours
+
+**Create a basic layout for adding a new preset**
+* Assignee: Anna
+* Time estimation: 8 hours
+
+**Implement adding new presets**
+* Assignee: Sander
+* Time estimation: 4 hours
+
+**Implement updating presets**
+* Assignee: Hele-Andra
+* Time estimation: 4 hours
+
+**Implement deleting presets**
+* Assignee: Hele-Andra
+* Time estimation: 2 hours
+
+**Implement viewing presets**
+* Assignee: Kristiina
+* Time estimation: 16 hours

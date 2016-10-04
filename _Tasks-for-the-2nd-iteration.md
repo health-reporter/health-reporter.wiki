@@ -2,13 +2,21 @@
 
 **Write down release notes for the second iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/36)]
 * Assignee: Anna
-* Time estimation: 4 hours
+* Time estimation: 2 hours
 
 **Describe a CI environment in wiki** [[issue](https://github.com/health-reporter/health-reporter/issues/37)]
 * Assignee: Anna, Sander
-* Time estimation: 1 hour
+* Time estimation: 10 minutes
 
 **Describe a build process and deployment in wiki** [[issue](https://github.com/health-reporter/health-reporter/issues/38)]
+* Assignee: Anna
+* Time estimation: 1 hour
+
+**Write down changes in requirements for the 2nd iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/39)]
+* Assignee: Anna
+* Time estimation: 5 minutes
+
+**Add tasks for the 3rd iteration into the issue tracker** [[issue](https://github.com/health-reporter/health-reporter/issues/40)]
 * Assignee: Anna
 * Time estimation: 1 hour
 
@@ -27,15 +35,15 @@
 * Time estimation: 2 hours
 
 **Implement adding new clients in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/15)]
-* Assignee: Sander
+* Assignee: Kristiina
 * Time estimation: 4 hours
 
 **Implement showing clients' information in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/16)]
-* Assignee: Anna
+* Assignee: Kristiina
 * Time estimation: 2 hours
 
 **Implement showing total number of clients in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/17)]
-* Assignee: Hele-Andra
+* Assignee: Kristiina
 * Time estimation: 1 hour
 
 **Implement updating client information in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/27)]
@@ -59,11 +67,11 @@
 ## Tests view
 
 **Create a basic layout for the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/22)]
-* Assignee: Kristiina
+* Assignee: Hele-Andra
 * Time estimation: 8 hours
 
 **Implement adding new tests from the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
-* Assignee: Sander
+* Assignee: Hele-Andra
 * Time estimation: 8 hours
 
 **Implement showing the total number of tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/25)]

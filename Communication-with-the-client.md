@@ -32,7 +32,7 @@
 * ??
 * ??
 
-[Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
+[Conversation notes](https://docs.google.com/document/d/1OPV7f5oMDq1MuXSRF8jK9FmDzz58-_c9NE5boLX4VqI/edit?usp=sharing)
 
 # Emails from the client
 

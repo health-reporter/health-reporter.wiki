@@ -21,16 +21,16 @@
 * Time estimation: 1 hour
 
 **Add tasks for the 2nd iteration into the issue tracker** [[issue](https://github.com/BA5S85/health-reporter/issues/10)]
-* Assignees: Anna, Kristiina
-* Time estimation: 2 hours
+* Assignees: Anna
+* Time estimation: 1 hour
 
 **Add links between tasks in the issue tracker and code in the repository** [[issue](https://github.com/BA5S85/health-reporter/issues/11)]
 * Assignees: Anna, Kristiina
 * Time estimation: 8 hours
 
 **Create a workflow plan** [[issue](https://github.com/BA5S85/health-reporter/issues/13)]
-* Assignees: Anna, Kristiina
-* Time estimation: 4 hours
+* Assignees: Anna
+* Time estimation: 3 hours
 
 **Add the times of meetings with the customer** [[issue](https://github.com/BA5S85/health-reporter/issues/9)]
 * Assignee: Anna

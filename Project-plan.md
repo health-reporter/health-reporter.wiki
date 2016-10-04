@@ -184,6 +184,14 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Hele-Andra
 * Time estimation: 1 hour
 
+**Implement deleting a client in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/28)]
+* Assignee: Kristiina
+* Time estimation: 2 hours
+
+**Implement searching for clients in the Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/29)]
+* Assignee: Kristiina
+* Time estimation: 8 hours
+
 **Create a basic layout for the New client and Update client view** [[issue](https://github.com/BA5S85/health-reporter/issues/21)]
 * Assignee: Kristiina
 * Time estimation: 4 hours
@@ -226,10 +234,6 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Assignee: Hele-Andra
 * Time estimation: 4 hours
 
-**Implement deleting a client in Clients table view** [[issue](https://github.com/BA5S85/health-reporter/issues/28)]
-* Assignee: Sander
-* Time estimation: 2 hours
-
 **Create a layout for the New appraisal view**
 * Assignee: Kristiina
 * Time estimation: 24 hours
@@ -263,10 +267,6 @@ A task is done when it has been verified and marked as ‘Closed’ by a QA unde
 * Time estimation: 4 hours
 
 ## Tasks for the 4th iteration
-
-**Implement searching for clients** [[issue](https://github.com/BA5S85/health-reporter/issues/29)]
-* Assignee: Sander
-* Time estimation: 16 hours
 
 **Implement showing the overall ratings for health categories (in percents) in the Clients appraisal history view**
 * Assignee: Hele-Andra

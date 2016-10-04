@@ -28,7 +28,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 
 ## Requirements related to appraisals
 
-[Clients appraisal history view](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-appraisal-history-view)
+[Clients appraisal history view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-appraisal-history-view)
   
 9. A user shall be able to see client’s full name, age, gender and group name on Clients appraisal history view. [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
 10. A user shall be able to add new appraisals of the selected client to the Clients appraisal history view.
@@ -44,7 +44,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
   
 ## Requirements related to tests
 
-[Tests view](https://github.com/BA5S85/health-reporter/wiki/Mockups#tests-view)
+[Tests view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#tests-view)
   
 20. A user should see the total number of tests. [[issue](https://github.com/BA5S85/health-reporter/issues/25)]
 21. A user must be able to add new tests to the system. [[issue](https://github.com/BA5S85/health-reporter/issues/23)]

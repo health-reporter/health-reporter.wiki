@@ -1,4 +1,4 @@
-**Functional requirement**: System user shall be able to search clients by first name, last name, group name on the „Clients Main Table“ view.  
+**Functional requirement**: System user shall be able to search clients by first name, last name, group name on the „Clients Main Table“ view. [[issue](https://github.com/health-reporter/health-reporter/issues/29)]
   
 **Precondition**: User is on the „Clients Main Table“ view.  
   
@@ -15,5 +15,4 @@ A2) System will show message „No matches found“. Next go on with 1).
 **Related mockups:**  
   
 [[images/clients.png]]  
-_Picture 1 - “Clients Main Table” view_  
-  
+_Picture 1 - “Clients Main Table” view_

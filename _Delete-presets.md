@@ -1,26 +1,19 @@
  **Functional requirement**: A user shall be able to delete presets.   
   
-**Precondition**: User is on the „Manage presets“ view and has already pressed "Edit preset" button on the desired preset. View „Edit Preset“ has opened, containing:   
-1) Preset name field  
-2) List of all tests with checkboxes. The tests that are in this preset have their checkbox checked.  
-Preset name is required and atleast one checkbox has to be checked
-  
+**Precondition**: User is on the „Manage presets“ view containing a list of all presets with a "Delete preset" button.  
   
 **Primary Actor**: System user  
   
 **Main Success Scenario**:  
-1) User checks the desired tests.  
-2) User presses the button „Save“.  
-3) Preset contains the checked tests.  
+1) User presses the "Delete preset" button on the desired preset.  
+2) User is prompted with an "Are you sure you want to delete this preset" message.  
+3) User presses "Yes".  
+4) Preset is deleted.  
   
 **Extensions**:  
-A1) User erased the preset's name.  
-A2) User presses on button „Save“.  
-A3) Preset is not changed, system will tell to the user that preset name is required. Next go on with 1).  
-B1) User doesn't have any tests checked.  
-B2) User presses on button "Save".  
-B3) Preset is not changed, system will the user that atleast one test has to be checked. Next go on with 1).  
-C1) User changes his/her mind and doesn’t want to make a add tests to the preset.  
-C2) User presses on the button „Back“.  
+A1) User presses the "Delete preset" button on the desired preset.  
+A2) User is prompted with an "Are you sure you want to delete this preset" message.  
+A3) User presses "No".  
+A4) Preset is not deleted. Next go on with 1).  
   
   

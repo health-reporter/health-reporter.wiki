@@ -1,4 +1,4 @@
-**Functional requirement**: System user shall be able to delete clients from the system.  
+**Functional requirement**: System user shall be able to delete clients from the system. [[issue](https://github.com/health-reporter/health-reporter/issues/28)]
   
 **Title**: Deleting clients  
   
@@ -20,4 +20,3 @@ A3) Client has not been deleted.
   
 [[images/clients.png]]  
 _Picture 1 - “Clients Main Table” view_  
-  

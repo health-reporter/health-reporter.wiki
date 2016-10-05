@@ -17,4 +17,6 @@
   
 [[images/tests.png|width=620px]]   
 
-  
+# Select tests for appraisal view
+
+[[images/selectTestsForAppraisal.png|width=620px]]

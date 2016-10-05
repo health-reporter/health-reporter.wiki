@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to see client’s full name, age, gender and group name on Clients appraisal history view. [[issue](https://github.com/health-reporter/health-reporter/issues/19)]
 
-**Precondition**: User has selected a client from the Clients table. The "Clients appraisal history" view has been opened.
+**Precondition**: User has selected a client from the Clients table. The "Clients appraisal history" view has opened.
 
 **Primary Actor**: System user
 

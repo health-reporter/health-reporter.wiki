@@ -1,4 +1,4 @@
-**Functional requirement**: System user shall be able to update client information. (first and last name, group name, email, gender, date of birth)  
+**Functional requirement**: System user shall be able to update client information. (first and last name, group name, email, gender, date of birth). [[issue](https://github.com/health-reporter/health-reporter/issues/27)]
   
 **Precondition**: User is on the „Clients Main Table“ view and has clicked on a client whose data he/she wants to Update (Minus mark :  „ - “). View „Update“ has opened, where are filled fields with clients data that he/she clicked on:   
 1) First name   
@@ -30,6 +30,3 @@ _Picture 1 - “Clients Main Table” view_
   
 [[images/update.png|width=600px]]   
 _Picture 2 - “Update Client” view_
-  
-
-

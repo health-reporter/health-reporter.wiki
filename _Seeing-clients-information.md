@@ -12,6 +12,11 @@ A1) If user hasn't added no clients to the application then the table is empty.
 A2) User adds some clients to the system  
 A3) Next go on with 1)  
   
+**Related mockups:**  
+  
+[[images/clients.png]]  
+_Picture 1 - “Clients Main Table” view_  
+  
 
 
 

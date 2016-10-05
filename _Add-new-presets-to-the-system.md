@@ -2,7 +2,7 @@
   
 **Precondition**: User is on the „Tests Main Table“ view and has already clicked on the button „New Preset“. View „New Preset“ has opened, containing:   
 1) Preset name field  
-2) List of all tests with empty checkboxes 
+2) List of all tests with empty checkboxes.  
 Preset name is required and atleast one checkbox has to be checked
   
 **Primary Actor**: System user  

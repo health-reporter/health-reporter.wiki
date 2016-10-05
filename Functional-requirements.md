@@ -59,7 +59,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 
 28. A user shall be able to add presets to the system. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Add-new-presets-to-the-system)]
 29. A user shall be able to add new tests to the preset (update).
-30. A user shall be able to delete presets.
+30. A user shall be able to delete presets. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Delete-presets)]  
 31. A user shall be able to view presets.
 
 ## Requirements related to the whole system

@@ -20,17 +20,13 @@
 
 ## 2nd meeting
 
-**Date:** ??.10.2016
+**Date:** 05.10.2016
 
-**Time:** ??.?? - ??.?? (?? hour ?? minutes)
+**Time:** 14.00 - 15.00 (1 hour)
 
 **Participants:** the client, the whole team
 
 **Via:** personally (at Liivi 2, Tartu)
-
-**Topics discussed:**
-* ??
-* ??
 
 [Conversation notes](https://docs.google.com/document/d/1OPV7f5oMDq1MuXSRF8jK9FmDzz58-_c9NE5boLX4VqI/edit?usp=sharing)
 

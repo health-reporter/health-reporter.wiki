@@ -8,9 +8,6 @@
 **Main Success Scenario**:  
 1) Total number of clients is shown on the „Clients Main Table“ view.  
   
-**Extensions**:   
-No extensions.  
-  
 **Related mockups:**  
   
 [[images/clients.png]]  

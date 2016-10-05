@@ -1,6 +1,8 @@
 # Meetings
 
-## 1st meeting
+## 1st iteration
+
+### 1st meeting
 
 **Date:** 09.09.2016
 
@@ -18,7 +20,9 @@
 
 [Conversation notes](https://docs.google.com/document/d/1NJVpcRrjSL876SjXH1MMOVMgI2Gs6oxX-ORPEoXW3iI/edit?usp=sharing)
 
-## 2nd meeting
+## 2nd iteration
+
+### 2nd meeting
 
 **Date:** 05.10.2016
 

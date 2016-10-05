@@ -24,7 +24,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 4. A user shall be able to search clients by first name, last name, group name on Clients table view. [[use case](https://github.com/BA5S85/health-reporter/wiki/_Searching-clients)] [[issue](https://github.com/BA5S85/health-reporter/issues/29)]
 5. A user should see the total number of clients on Clients table view. [[use case]( https://github.com/health-reporter/health-reporter/wiki/_Showing-total-number-of-clients)] [[issue](https://github.com/BA5S85/health-reporter/issues/17)]
 6. A user should see all his/her clients information - first name, last name, group name, last appraisal and age on Clients table view. [[use case]( https://github.com/health-reporter/health-reporter/wiki/_Seeing-clients-information)] [[issue](https://github.com/BA5S85/health-reporter/issues/16)]
-7. A user should see clients complete appraisal history if he/she clicks on clients name (or row) on Clients table view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-clients-appraisal-history)][[issue](https://github.com/BA5S85/health-reporter/issues/46)] 
+7. A user should see clients complete appraisal history if he/she clicks on clients name (or row) on Clients table view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-clients-appraisal-history)] [[issue](https://github.com/BA5S85/health-reporter/issues/46)] 
 
 ## Requirements related to appraisals
 

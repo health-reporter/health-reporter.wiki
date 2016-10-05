@@ -1,6 +1,6 @@
  **Functional requirement**: A user shall be able to add new tests to a preset.   
   
-**Precondition**: User is on the „Tests Main Table“ view and has already clicked on the button „Manage Presets“. View „Manage presets“ has opened, containing a list of all presets with an "Edit preset" button. User has pressed "Edit preset" button on the desired preset. View „Edit Preset“ has opened, containing:   
+**Precondition**: User is on the „Manage presets“ view and has already clicked on the button „Edit preset“. View „Edit Preset“ has opened, containing:   
 1) Preset name field  
 2) List of all tests with checkboxes. The tests that are in this preset have their checkbox checked.  
 Preset name is required and atleast one checkbox has to be checked

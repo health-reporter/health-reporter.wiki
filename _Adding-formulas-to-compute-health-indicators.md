@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to enter formulas to compute additional health indicators.
   
-**Precondition**: User is on the „Tests view" and has already clicked on the button „New Test“. View „New Test“ has opened, where are empty fields:   
+**Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. View „New Test“ has opened, where are empty fields:   
 1) Name    
 2) Category   
 3) Description    
@@ -37,7 +37,5 @@ B2) Next go on with 3) .
 [[images/tests.png]]  
 _Picture 1 - “Tests view"_  
   
-[[images/newTest.png|width=620px]] 
-_Picture 1 - “New Test” view_  
-   
-  
+[[images/newTest.png|width=620px]]  
+_Picture 2 - “New Test” view_  

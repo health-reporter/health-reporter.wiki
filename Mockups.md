@@ -34,6 +34,6 @@
 
 [[images/managePresets.png|width=620px]]
 
-# New preset view
+# Define preset view
 
 [[images/newPreset.png]]

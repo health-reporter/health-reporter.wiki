@@ -48,7 +48,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
   
 20. A user should see the total number of tests. [[use case] (https://github.com/health-reporter/health-reporter/wiki/_Showing-total-number-of-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/25)]
 21. A user must be able to add new tests to the system. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-tests-to-the-system)] [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
-22. A user shall be able to update tests (all fields except ID field). [[issue](https://github.com/BA5S85/health-reporter/issues/49)]
+22. A user shall be able to update tests (all fields except ID field). [[use case](https://github.com/health-reporter/health-reporter/wiki/_Updating-Tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/49)]
 23. A user shall be able to delete tests. [[issue](https://github.com/BA5S85/health-reporter/issues/50)]
 24. A user shall be able to view their tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-inserted-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
 25. A user shall be able to search tests by name. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Searching-tests)]

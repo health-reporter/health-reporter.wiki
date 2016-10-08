@@ -1,4 +1,5 @@
 # Clients table view
+
 [[images/clients.png]]  
   
 # New client view
@@ -28,6 +29,10 @@
 # New appraisal view
 
 [[images/newAppraisal.png|width=620px]]
+
+# Manage presets view
+
+[[images/managePresets.png|width=700px]]
 
 # New preset view
 

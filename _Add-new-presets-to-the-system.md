@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to add presets to the system.   
   
-**Precondition**: User is on the „Tests Main Table“ view and has already clicked on the button „New Preset“. View „New Preset“ has opened, containing:   
+**Precondition**: User is on the „Manage presets“ view and has already clicked on the button „Add new preset“. View „New Preset“ has opened, containing:   
 1) Preset name field  
 2) List of all tests with empty checkboxes.  
 Preset name is required and at least one checkbox has to be checked.
@@ -25,6 +25,6 @@ C2) User presses on the button „Back“.
 
 **Related mockups**:
 
-[[images/tests.png|width=620px]]
+[[images/managePresets.png|width=620px]]
 
 _Picture 1 - “Tests Main Table” view_

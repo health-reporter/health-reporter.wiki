@@ -1,4 +1,4 @@
- **Functional requirement**: A user must be able to add new tests to the system.
+ **Functional requirement**: A user must be able to add new tests to the system. [[issue](https://github.com/health-reporter/health-reporter/issues/23)]
   
 **Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. View „New Test“ has opened, where are empty fields:   
 1) Name    

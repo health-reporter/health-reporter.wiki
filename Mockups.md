@@ -32,7 +32,7 @@
 
 # Manage presets view
 
-[[images/managePresets.png|width=700px]]
+[[images/managePresets.png|width=620px]]
 
 # New preset view
 

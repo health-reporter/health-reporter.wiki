@@ -17,5 +17,4 @@ A1) If the client is new and any appraisals haven't been done then no results ar
 _Picture 1 - “Clients Main Table” view_  
     
 [[images/appraisalHistory.png|width=620px]]   
-_Picture 2 - "Clients appraisal history" view
-  
+_Picture 2 - "Clients appraisal history" view_

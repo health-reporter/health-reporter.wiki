@@ -4,12 +4,11 @@
 
 **Primary Actor**: System user
 
-**Main Success Scenario**:
-
+**Main Success Scenario**:  
 1) User sees client's full name, age, gender and group name
 
 **Related mockups**:
 
-![](https://raw.githubusercontent.com/wiki/health-reporter/health-reporter/images/appraisalHistory.png)
+[[images/appraisalHistory.png|width=620px]]
 
 _Picture 1 - “Clients appraisal history” view_  

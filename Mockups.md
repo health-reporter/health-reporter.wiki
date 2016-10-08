@@ -28,3 +28,7 @@
 # New appraisal view
 
 [[images/newAppraisal.png|width=620px]]
+
+# New preset view
+
+[[images/newPreset.png]]

@@ -1,4 +1,4 @@
-**Functional requirement**: A user shall be able to update tests (all fields except ID field).  
+**Functional requirement**: A user shall be able to update tests (all fields except ID field). [[issue](https://github.com/health-reporter/health-reporter/issues/49)]
   
 **Precondition**: User is on the „Tests“ view and has clicked on a test that he/she wants to Update. On the right side of the page selected test with all the test information has opened. There are fields:  
 1) Name    

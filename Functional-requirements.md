@@ -31,8 +31,8 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 [Clients appraisal history view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-appraisal-history-view)
   
 9. A user shall be able to see client’s full name, age, gender and group name on Clients appraisal history view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Viewing-client%E2%80%99s-full-name,-age,-gender-and-group-name-on-appraisal-history-view)] [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
-10. A user shall be able to add new appraisals of the selected client to the Clients appraisal history view. [[issue](https://github.com/health-reporter/health-reporter/issues/48)]
-11. A user shall be able to add new tests into the system from Clients appraisal history view. [[issue](https://github.com/BA5S85/health-reporter/issues/24)]
+10. A user shall be able to add new appraisals of the selected client to the Clients appraisal history view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-appraisals-of-the-selected-client)] [[issue](https://github.com/health-reporter/health-reporter/issues/48)]
+11. A user shall be able to add tests to the selected appraisals. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-tests-to-appraisals)] [[issue](https://github.com/BA5S85/health-reporter/issues/24)]
 12. A user shall be able to see user test scores of each test (results are sorted by dates – last date scores are in the beginning of table) on the Clients appraisal history view. [[issue](https://github.com/health-reporter/health-reporter/issues/44)]
 13. A user shall be able to see for each test in which units the measurement/observation was taken on the Clients appraisal history view. [[issue](https://github.com/health-reporter/health-reporter/issues/45)]
 14. A user should see the overall ratings for health categories (in percents) on the Clients appraisal history view.
@@ -53,7 +53,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 24. A user shall be able to view their tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-inserted-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
 25. A user shall be able to search tests by name. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Searching-tests)]
 26. A user shall be able to enter formulas to compute additional health indicators. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-formulas-to-compute-health-indicators)]
-27. A user shall be able to see all the tests that belog under the category that user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
+27. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
 
 ## Requirements related to presets
 

@@ -4,8 +4,7 @@
 
 **Primary Actor**: System user
 
-**Main Success Scenario**:
-
+**Main Success Scenario**:  
 1) User clicks on a "Add test" button. The "Select tests for appraisal" view opens, where the checkboxes for tests that are already in the appraisal are checked.  
 2) The user checks some more tests and/or presets.  
 3) The "Update appraisal" view opens. In it, there are new fields for the recently selected tests.  

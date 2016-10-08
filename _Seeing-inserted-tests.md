@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to view their tests.     
   
-**Precondition**: User is on the „Tests view".  
+**Precondition**: User is on the „Tests“ view.  
   
 **Primary Actor**: System user  
   
@@ -15,8 +15,4 @@ A3) Next go on with 1)
 **Related mockups:**  
   
 [[images/tests.png]]  
-_Picture 1 - “Tests view"_  
-  
-
-
-
+_Picture 1 - “Tests“ view_

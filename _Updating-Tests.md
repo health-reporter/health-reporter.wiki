@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to update tests (all fields except ID field).  
   
-**Precondition**: User is on the „Tests view“ and has clicked on a test that he/she wants to Update. On the right side of the page selected test with all the test information has opened. There are fields:  
+**Precondition**: User is on the „Tests“ view and has clicked on a test that he/she wants to Update. On the right side of the page selected test with all the test information has opened. There are fields:  
 1) Name    
 2) Category   
 3) Description    
@@ -16,7 +16,6 @@
 13) Raiting word  
 14) Interpretation    
 Required fields are: 1), 4), 7), 8), 11), 12)
-  
   
 **Primary Actor**: System user  
   
@@ -35,5 +34,4 @@ B2) User Can just leave the page and go on with some other activities.
 **Related mockups:**  
   
 [[images/tests.png]]  
-_Picture 1 - “Tests view”_  
-  
+_Picture 1 - “Tests“ view_

@@ -5,7 +5,6 @@
 2) List of all tests with checkboxes. The tests that are in this preset have their checkbox checked.  
 Preset name is required and atleast one checkbox has to be checked
   
-  
 **Primary Actor**: System user  
   
 **Main Success Scenario**:  
@@ -22,5 +21,9 @@ B2) User presses on button "Save".
 B3) Preset is not changed, system will the user that atleast one test has to be checked. Next go on with 1).  
 C1) User changes his/her mind and doesn’t want to make a add tests to the preset.  
 C2) User presses on the button „Back“.  
-  
-  
+
+**Related mockups**:
+
+[[images/managePresets.png|width=700px]]
+
+_Picture 1 - “Manage presets” view_

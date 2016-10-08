@@ -1,7 +1,7 @@
 
-**Functional requirement:** A user should see the total number of tests on "Tests view".
+**Functional requirement:** A user should see the total number of tests on "Tests" view.
   
-**Precondition**: User is on the "Tests view".  
+**Precondition**: User is on the "Tests" view.  
   
 **Primary Actor**: System user
     
@@ -11,4 +11,4 @@
 **Related mockups:**  
   
 [[images/tests.png]]  
-_Picture 1_ - "Tests" view 
+_Picture 1 - "Tests" view_

@@ -28,11 +28,3 @@ C2) User presses on the button „Back“.
 [[images/tests.png|width=620px]]
 
 _Picture 1 - “Tests Main Table” view_
-
-[[images/newPreset.png]]
-
-_Picture 2 - “New preset” view_
-
-[[images/selectTestsForAppraisal.png|width=620px]]
-
-_Picture 3 - “Select tests for preset” view_

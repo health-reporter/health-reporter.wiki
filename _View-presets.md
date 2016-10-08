@@ -1,4 +1,4 @@
- **Functional requirement**: A user shall be able to aview presets.   
+**Functional requirement**: A user shall be able to view presets.   
   
 **Precondition**: User is on the „Tests Main Table“ view.   
   

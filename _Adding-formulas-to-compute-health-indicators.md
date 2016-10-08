@@ -20,9 +20,9 @@ Required fields are: 1), 4), 7), 8), 11), 12)
 **Primary Actor**: System user  
   
 **Main Success Scenario**:  
-1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Decimal, Position, Raiting word, Interpretation.
-2) User enters Formula Female and Formula Male. (User can select formula varibles also from the dropdown menu from the side). 
-3) User presses the button „Create“.  
+1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Decimal, Position, Raiting word, Interpretation.  
+2) User enters Formula Female and Formula Male. (User can select formula varibles also from the dropdown menu from the side).   
+3) User presses the button „Create“.    
 4) New test has been made and formulas have been added to the test.  
   
 **Extensions**:  

@@ -1,4 +1,4 @@
-**Functional requirement**: A user shall be able to view their tests.     
+**Functional requirement**: A user shall be able to view their tests. [[issue](https://github.com/health-reporter/health-reporter/issues/26)] 
   
 **Precondition**: User is on the „Tests“ view.  
   

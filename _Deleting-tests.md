@@ -1,4 +1,4 @@
-**Functional requirement**: A user shall be able to delete tests.  
+**Functional requirement**: A user shall be able to delete tests. [[issue](https://github.com/health-reporter/health-reporter/issues/50)]
   
 **Title**: Deleting tests
   

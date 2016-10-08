@@ -2,7 +2,7 @@
   
 **Title**: Deleting tests
   
-**Precondition**: User is on the „Tests view“ and has clicked on a test whose data he/she wants to delete („Delete“ button).   
+**Precondition**: User is on the „Tests“ view and has clicked on a test whose data he/she wants to delete („Delete“ button).   
   
 **Primary Actor**: System user  
   
@@ -19,4 +19,4 @@ A3) Test has not been deleted.
 **Related mockups:**  
   
 [[images/tests.png]]  
-_Picture 1 - “Tests view”_  
+_Picture 1 - “Tests“ view_  

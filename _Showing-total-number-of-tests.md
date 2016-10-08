@@ -1,5 +1,5 @@
 
-**Functional requirement:** A user should see the total number of tests on "Tests" view.
+**Functional requirement:** A user should see the total number of tests on "Tests" view. [[issue](https://github.com/health-reporter/health-reporter/issues/25)]
   
 **Precondition**: User is on the "Tests" view.  
   

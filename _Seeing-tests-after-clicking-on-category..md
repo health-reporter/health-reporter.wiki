@@ -1,4 +1,4 @@
-**Functional requirement:** A user shall be able to see all the tests that belog under the category that user has clicked on.   
+**Functional requirement:** A user shall be able to see all the tests that belog under the category that user has clicked on. [[issue](https://github.com/health-reporter/health-reporter/issues/51)]
   
 **Precondition**: User is on the "Tests" view.  
   

@@ -5,9 +5,8 @@
 **Primary Actor**: System user
 
 **Main Success Scenario**:  
-1) User clicks the 'Clients' button.
-
-2)The "Clients table view" view has opened.
+1) User clicks the 'Clients' button.  
+2) The "Clients table view" view has opened.
 
 **Related mockups**:
 

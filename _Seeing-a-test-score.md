@@ -5,8 +5,7 @@
 **Primary Actor**: System user
 
 **Main Success Scenario**:  
-1) User selects an appraisal.
-
+1) User selects an appraisal.  
 2) User sees a test score in a rating scale. (the bold black line next to the ratings scale)
 
 **Related mockups**:

@@ -18,14 +18,14 @@
   
 1. Added a "Tests" tab.  
 2. Added a "Total" label in the "Tests" tab that denotes a total number of tests in the system.
-3. Added a functionality to add new categories for tests in the "Tests" tab. In order to do so, press the "Add new category" button, fill in the name field, choose a parent category (if you've previously created a category) and press "Create".
+3. Added a functionality to add new categories for tests in the "Tests" tab. In order to do so, press the "Add new category" button, fill in the name field, choose a parent category (if needed and if you've previously created one) and press "Create".
 4. Added a functionality to add basic tests in the "Tests" tab. To do so, press "Add new test" button, fill in the fields for name and description of the test, choose a category and press "Create".
 5. Added a functionality to go back from the "New category" screen back to the "Tests" table by pressing the "Back" button.
 
 ## Fixed bugs
   
 1. Fixed a bug that prevented the program from closing after the application window has been closed. [[issue](https://github.com/health-reporter/health-reporter/issues/32)]
-2. Fixed a bug that showed a "Input string was not in a correct format" error when adding new clients. [[issue](https://github.com/health-reporter/health-reporter/issues/33)]
+2. Fixed a bug that showed an "Input string was not in a correct format" error when adding new clients. [[issue](https://github.com/health-reporter/health-reporter/issues/33)]
 
 ## Known issues
 

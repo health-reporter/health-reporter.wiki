@@ -28,3 +28,4 @@
 ## Known issues
 
 In the back database field "updated" time zone needs to be changed. 
+Adding the tests is in the middle of progress and deadline is 3'rd iteration.

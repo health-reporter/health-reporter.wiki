@@ -27,3 +27,15 @@ _A user shall be able to add new tests into the system from Clients appraisal hi
 was changed to
 
 _A user shall be able to add tests to the selected appraisals_.
+
+### 2
+
+Added a new requirement
+
+_A user shall be able to add tests of a selected appraisal to a preset_.
+
+### 3
+
+Added a new requirement
+
+_A user shall be able to add new categories to the Tests view_.

@@ -74,6 +74,10 @@
 * Assignee: Hele-Andra
 * Time estimation: 8 hours
 
+**Implement adding new categories for tests** [[issue](https://github.com/BA5S85/health-reporter/issues/53)]
+* Assignee: Sander
+* Time estimation: 2 hours
+
 ## Other
 
 **Create a database** [[issue](https://github.com/BA5S85/health-reporter/issues/30)]

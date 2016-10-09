@@ -53,3 +53,7 @@
 **Implement viewing presets**
 * Assignee: Kristiina
 * Time estimation: 16 hours
+
+**Implement adding tests of a selected appraisal to a preset**
+* Assignee: Anna
+* Time estimation: 4 hours

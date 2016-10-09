@@ -3,11 +3,11 @@
 ## Anna
 **Roles**
 
-Communication Manager, Project Manager, QA Engineer
+System Analyst, Communication Manager, Project Manager, QA Engineer
 
 **Responsibilities**
 
-Team's internal and external communication, project plan, issue tracker management, wiki management, testing
+Requirements, team internal and external communication, project plan, issue tracker management, wiki management, testing
 
 ## Hele-Andra
 **Roles**
@@ -30,11 +30,11 @@ Requirements, issue tracker management, full-stack development, testing
 ## Sander
 **Roles**
 
-Database Designer, Full-Stack Developer, QA Automation Engineer, QA Engineer
+System Analyst, Database Designer, Full-Stack Developer, QA Automation Engineer, QA Engineer
 
 **Responsibilities**
 
-Data model design, full-stack development, CI environment management, testing
+Requirements, data model design, full-stack development, CI environment management, testing
 
 # Communication means
 

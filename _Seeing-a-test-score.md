@@ -1,0 +1,15 @@
+**Functional requirement**: A user after selecting an appraisal history of some client and clicking on test should see the test score in a scale next to the rating scale.
+
+**Precondition**: User has selected a client from the Clients table. The "Clients appraisal history" view has opened.
+
+**Primary Actor**: System user
+
+**Main Success Scenario**:  
+1) User selects a test.
+2) User sees a test score in a rating scale. (the bold black line next to the ratings scale)
+
+**Related mockups**:
+
+[[images/appraisalHistory.png|width=620px]]
+
+_Picture 1 - “Clients appraisal history” view_  

@@ -2,15 +2,11 @@
 
 **Write down release notes for the second iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/36)]
 * Assignee: Anna
-* Time estimation: 2 hours
+* Time estimation: 1 hour
 
 **Describe a CI environment in wiki** [[issue](https://github.com/health-reporter/health-reporter/issues/37)]
 * Assignee: Anna, Sander
-* Time estimation: 10 minutes
-
-**Describe a build process and deployment in wiki** [[issue](https://github.com/health-reporter/health-reporter/issues/38)]
-* Assignee: Anna
-* Time estimation: 1 hour
+* Time estimation: 2 hours
 
 **Write down changes in requirements for the 2nd iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/39)]
 * Assignee: Anna
@@ -23,7 +19,7 @@
 # Requirements
 
 **Write down at least 75% of the functional requirements in the detailed form** [[issue](https://github.com/health-reporter/health-reporter/issues/35)]
-* Assignee: Hele-Andra, Kristiina
+* Assignee: Anna, Sander, Hele-Andra, Kristiina
 * Time estimation: 8 hours
 
 # Development
@@ -71,7 +67,7 @@
 * Time estimation: 8 hours
 
 **Implement adding new tests from the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
-* Assignee: Hele-Andra
+* Assignee: Sander
 * Time estimation: 8 hours
 
 **Implement showing the total number of tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/25)]

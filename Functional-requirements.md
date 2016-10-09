@@ -53,7 +53,8 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 24. A user shall be able to view their tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-inserted-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
 25. A user shall be able to search tests by name. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Searching-tests)]
 26. A user shall be able to enter formulas to compute additional health indicators. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-formulas-to-compute-health-indicators)]
-27. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
+27. A user shall be able to add new categories to the Tests view. [[issue](https://github.com/BA5S85/health-reporter/issues/54)]
+28. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
 
 ## Requirements related to presets
 

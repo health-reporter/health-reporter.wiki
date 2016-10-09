@@ -5,14 +5,9 @@
 **Primary Actor**: System user
 
 **Main Success Scenario**:  
-1) User selects an appraisal.
+1) User clicks the 'Clients' button.
 
-2) User sees appraisal notes.
-
-**Extensions**:  
-A1) User selects an appraisal.
-
-A2) Appraisal notes are not shown (notes are not available).
+2)The "Clients table view" view has opened.
 
 **Related mockups**:
 

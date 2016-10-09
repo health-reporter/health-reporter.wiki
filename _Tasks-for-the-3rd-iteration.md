@@ -62,6 +62,10 @@
 * Assignee: Hele-Andra
 * Time estimation: 2 hours
 
+**Implement adding new tests from the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
+* Assignee: Sander
+* Time estimation: 8 hours
+
 **Implement deleting of tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/50)]
 * Assignee: Hele-Andra
 * Time estimation: 2 hours

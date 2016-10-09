@@ -5,8 +5,7 @@
 **Primary Actor**: System user
 
 **Main Success Scenario**:  
-1) User selects an appraisal.
-
+1) User selects an appraisal.  
 2) User sees which age group was used to calculate test score and/or rating scale.
 
 **Related mockups**:

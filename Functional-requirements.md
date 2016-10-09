@@ -41,6 +41,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 17. A user after selecting an appraisal history of some client and clicking on appraisal should see which age group formula was used to calculate test score and/or rating scale. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-age-group)]
 18. A user after selecting an appraisal history of some client and clicking on test should see appraisal notes (if available). [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-appraisal-notes)]
 19. A user shall be able to go back to the clients' table by clicking the 'Clients' button on the Clients appraisal history view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Going-back-to-the-clients'-view)] [[issue](https://github.com/BA5S85/health-reporter/issues/20)] 
+20. A user shall be able to add tests of a selected appraisal to a preset.
   
 ## Requirements related to tests
 
@@ -53,7 +54,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 24. A user shall be able to view their tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-inserted-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
 25. A user shall be able to search tests by name. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Searching-tests)]
 26. A user shall be able to enter formulas to compute additional health indicators. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-formulas-to-compute-health-indicators)]
-27. A user shall be able to add new categories to the Tests view. [[issue](https://github.com/BA5S85/health-reporter/issues/54)]
+27. A user shall be able to add new categories to the Tests view. [[issue](https://github.com/BA5S85/health-reporter/issues/53)]
 28. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
 
 ## Requirements related to presets

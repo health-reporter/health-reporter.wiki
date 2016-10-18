@@ -4,38 +4,38 @@
 
 ### 1
 
-_Client’s complete appraisal history must be loaded within 3 seconds_
+`Client’s complete appraisal history must be loaded within 3 seconds`
 
 was changed to
 
-_Client’s complete appraisal history must be loaded within a second_.
+`Client’s complete appraisal history must be loaded within a second`.
 
 ### 2
 
-_Searching a client must not take more than 5 seconds_
+`Searching a client must not take more than 5 seconds`
 
 was changed to
 
-_Each letter typed into the field for searching a client must filter (show fewer) clients instantly. There should be no lag whatsoever while the user types in the search box_.
+`Each letter typed into the field for searching a client must filter (show fewer) clients instantly. There should be no lag whatsoever while the user types in the search box`.
 
 ## Functional requirements
 
 ### 1
 
-_A user shall be able to add new tests into the system from Clients appraisal history view_
+`A user shall be able to add new tests into the system from Clients appraisal history view`
 
 was changed to
 
-_A user shall be able to add tests to the selected appraisals_.
+`A user shall be able to add tests to the selected appraisals`.
 
 ### 2
 
 Added a new requirement
 
-_A user shall be able to add tests of a selected appraisal to a preset_.
+`A user shall be able to add tests of a selected appraisal to a preset`.
 
 ### 3
 
 Added a new requirement
 
-_A user shall be able to add new categories to the Tests view_.
+`A user shall be able to add new categories to the Tests view`.

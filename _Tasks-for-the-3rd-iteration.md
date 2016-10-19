@@ -13,7 +13,7 @@
 ## Requirements
 
 **Describe the rest of the functional requirements in the detailed form** [[issue](https://github.com/health-reporter/health-reporter/issues/43)]
-* Assignee: Hele-Andra, Kristiina
+* Assignee: Anna
 * Time estimation: 2 hours
 
 ## Clients appraisal history view
@@ -59,7 +59,7 @@
 ## Tests view
 
 **Implement adding new tests from the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
-* Assignee: Sander
+* Assignee: Hele-Andra
 * Time estimation: 8 hours
 
 **Implement updating of tests in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/49)]

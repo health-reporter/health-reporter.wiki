@@ -3,11 +3,11 @@
 ## Anna
 **Roles**
 
-System Analyst, Communication Manager, Project Manager, QA Engineer
+System Analyst, Communication Manager, Project Manager, Full-Stack Developer, QA Engineer
 
 **Responsibilities**
 
-Requirements, team internal and external communication, project plan, issue tracker management, wiki management, testing
+Requirements, team communication, issue tracker management, wiki management, full-stack development, testing
 
 ## Hele-Andra
 **Roles**
@@ -21,11 +21,11 @@ Requirements, full-stack development, testing
 ## Kristiina
 **Roles**
 
-System Analyst, Full-Stack Developer, QA Engineer
+System Analyst, Communication Manager, Full-Stack Developer, QA Engineer
 
 **Responsibilities**
 
-Requirements, issue tracker management, full-stack development, testing
+Requirements, team communication, issue tracker management, full-stack development, testing
 
 ## Sander
 **Roles**

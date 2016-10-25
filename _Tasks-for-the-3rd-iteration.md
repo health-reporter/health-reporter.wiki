@@ -35,25 +35,25 @@
 * Time estimation: 2 hours
 
 **Implement showing test scores for each test in the appraisal** [[issue](https://github.com/BA5S85/health-reporter/issues/44)]
-* Assignee: Sander
+* Assignee: Kristiina
 * Time estimation: 4 hours
 
 **Implement showing the units of the measurements in the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/45)]
-* Assignee: Sander
+* Assignee: Kristiina
 * Time estimation: 4 hours
 
 **Implement showing client's complete appraisal history** [[issue](https://github.com/BA5S85/health-reporter/issues/46)]
-* Assignee: Sander
+* Assignee: Kristiina
 * Time estimation: 8 hours
 
 ## New appraisal view
 
 **Create a layout for the New appraisal view** [[issue](https://github.com/BA5S85/health-reporter/issues/47)]
-* Assignee: Anna
+* Assignee: Kristiina
 * Time estimation: 8 hours
 
 **Implement adding new appraisals to the database** [[issue](https://github.com/BA5S85/health-reporter/issues/48)]
-* Assignee: Anna
+* Assignee: Kristiina
 * Time estimation: 4 hours
 
 ## Tests view
@@ -73,6 +73,10 @@
 **Implement showing test categories and subcategories in the Tests view** [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
 * Assignee: Hele-Andra
 * Time estimation: 4 hours
+
+**Implement adding formulas to tests** [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
+* Assignee: Hele-Andra
+* Time estimation: 8 hours
 
 ## Other
 

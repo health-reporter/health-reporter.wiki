@@ -1,6 +1,6 @@
  **Functional requirement**: A user must be able to add new tests to the system. [[issue](https://github.com/health-reporter/health-reporter/issues/23)]
   
-**Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. View „New Test“ has opened, where are empty fields:   
+**Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. The following empty fields become available:   
 1) Name    
 2) Category   
 3) Description    
@@ -20,7 +20,7 @@ Required fields are: 1), 4), 7), 8), 11), 12)
 **Primary Actor**: System user  
   
 **Main Success Scenario**:  
-1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Formula Female, Formula Male, Decimal, Position, Raiting word, Interpretation.
+1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Formula Female, Formula Male, Decimal, Position, Raiting word, Interpretation.  
 2) User presses the button „Create“.  
 3) New test has been made.  
   
@@ -34,8 +34,4 @@ B2) User presses on the button „Back“.
 **Related mockups:**  
   
 [[images/tests.png]]  
-_Picture 1 - “Tests” view_  
-  
-[[images/newTest.png|width=600px]]   
-_Picture 2 - “New Test” view_  
-  
+_Picture 1 - “Tests” view_

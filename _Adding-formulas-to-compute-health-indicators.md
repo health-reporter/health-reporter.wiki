@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to enter formulas to compute additional health indicators.
   
-**Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. View „New Test“ has opened, where are empty fields:   
+**Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. The following empty fields become available:  
 1) Name    
 2) Category   
 3) Description    
@@ -27,15 +27,12 @@ Required fields are: 1), 4), 7), 8), 11), 12)
   
 **Extensions**:  
 A1) User forgot to enter required fields or some combination of them (Required fields are: 1), 4), 7), 8), 11), 12)) but has entered Formula Female and Formula Male.  
-A2) User presses on button „Create“  
-A3) New test has not been made, system will tell to the user what required fields he/she forgot to fill in. Next go on with 1).  
+A2) User presses on button „Create“.  
+A3) A new test has not been made, the system will tell the user what required fields he/she forgot to fill in. Next go on with 1).  
 B1) User changes his/her mind and doesn’t want to add a formula to the test. This is ok, because Formula Female ja Formula Male are not required fields.  
-B2) Next go on with 3) .  
+B2) Next go on with 3).  
   
 **Related mockups:**  
   
 [[images/tests.png]]  
 _Picture 1 - “Tests view"_  
-  
-[[images/newTest.png|width=620px]]  
-_Picture 2 - “New Test” view_  

@@ -1,8 +1,14 @@
 # Project management
 
-**Write down release notes for the fourth iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/41)]
+**Write down release notes for the fourth iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/73)]
 * Assignee: Anna
 * Time estimation: 2 hours
+
+# Requirements
+
+**Verify two non-functional requirements and document the results** [[issue](https://github.com/health-reporter/health-reporter/issues/74)]
+* Assignee: Sander
+* Time estimation: 4 hours
 
 # Development
 

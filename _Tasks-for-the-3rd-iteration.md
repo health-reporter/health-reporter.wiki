@@ -1,6 +1,4 @@
-# Development
-
-## Project management
+# Project management
 
 **Write down release notes for the third iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/41)]
 * Assignee: Anna
@@ -10,11 +8,13 @@
 * Assignee: Anna
 * Time estimation: 1 hour
 
-## Requirements
+# Requirements
 
 **Describe the rest of the functional requirements in the detailed form** [[issue](https://github.com/health-reporter/health-reporter/issues/43)]
 * Assignee: Anna
 * Time estimation: 2 hours
+
+# Development
 
 ## Clients appraisal history view
 

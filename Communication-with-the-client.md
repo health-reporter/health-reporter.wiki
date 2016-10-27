@@ -34,6 +34,20 @@
 
 [Conversation notes](https://docs.google.com/document/d/1OPV7f5oMDq1MuXSRF8jK9FmDzz58-_c9NE5boLX4VqI/edit?usp=sharing)
 
+## 3rd iteration
+
+### 3rd meeting
+
+**Date:** 28.10.2016
+
+**Time:** 10.30 - ??.?? (???)
+
+**Participants:** the client, the whole team
+
+**Via:** personally (at Liivi 2, Tartu)
+
+[Conversation notes](https://docs.google.com/document/d/1d5d3iIESXReMU3sXoSEtGM0cdyvdVcYRPVU2fLfy5nE/edit?usp=sharing)
+
 # Emails from the client
 
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)

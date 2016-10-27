@@ -1,3 +1,9 @@
+# Project management
+
+**Write down release notes for the fourth iteration** [[issue](https://github.com/health-reporter/health-reporter/issues/41)]
+* Assignee: Anna
+* Time estimation: 2 hours
+
 # Development
 
 ## Clients appraisal history view
@@ -25,30 +31,34 @@
 ## Tests view
 
 **Implement searching tests by name in the Tests view** [[issue](https://github.com/health-reporter/health-reporter/issues/65)]
-* Assignee: Sander
-* Time estimation: 4 hours
+* Assignee: Anna
+* Time estimation: 1 hour
 
 ## Presets
 
-**Create a basic layout for adding a new preset** [[issue](https://github.com/health-reporter/health-reporter/issues/66)]
+**Create a basic layout for Manage Presets view** [[issue](https://github.com/health-reporter/health-reporter/issues/72)]
 * Assignee: Anna
-* Time estimation: 8 hours
+* Time estimation: 4 hours
+
+**Create a basic layout for New Preset view** [[issue](https://github.com/health-reporter/health-reporter/issues/66)]
+* Assignee: Anna
+* Time estimation: 4 hours
 
 **Implement adding new presets** [[issue](https://github.com/health-reporter/health-reporter/issues/67)]
-* Assignee: Sander
+* Assignee: Anna
 * Time estimation: 4 hours
 
 **Implement updating presets** [[issue](https://github.com/health-reporter/health-reporter/issues/68)]
-* Assignee: Hele-Andra
-* Time estimation: 4 hours
+* Assignee: Anna
+* Time estimation: 1 hour
 
 **Implement deleting presets** [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
-* Assignee: Hele-Andra
-* Time estimation: 2 hours
+* Assignee: Anna
+* Time estimation: 1 hour
 
 **Implement viewing presets** [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
-* Assignee: Kristiina
-* Time estimation: 16 hours
+* Assignee: Anna
+* Time estimation: 4 hours
 
 **Implement adding tests of a selected appraisal to a preset** [[issue](https://github.com/health-reporter/health-reporter/issues/71)]
 * Assignee: Anna

@@ -40,7 +40,7 @@
 
 **Date:** 28.10.2016
 
-**Time:** 10.30 - ??.?? (???)
+**Time:** 10.30 - 11.50 (1 hour 20 minutes)
 
 **Participants:** the client, the whole team
 

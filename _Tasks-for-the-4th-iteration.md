@@ -34,38 +34,28 @@
 * Assignee: Hele-Andra
 * Time estimation: 8 hours
 
+**Create a basic layout for Define Preset view** [[issue](https://github.com/health-reporter/health-reporter/issues/66)]
+* Assignee: Anna
+* Time estimation: 2 hours
+
+**Implement deleting presets in the Client Appraisal History view** [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
+* Assignee: Anna
+* Time estimation: 2 hours
+
+**Implement showing presets in the New Appraisal view** [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
+* Assignee: Anna
+* Time estimation: 2 hours
+
+**Implement adding tests of a selected appraisal to a preset** [[issue](https://github.com/health-reporter/health-reporter/issues/71)]
+* Assignee: Anna
+* Time estimation: 2 hours
+
+**Implement renaming presets in the Client Appraisal History view** [[issue](https://github.com/health-reporter/health-reporter/issues/78)]
+* Assignee: Anna
+* Time estimation: 2 hours
+
 ## Tests view
 
 **Implement searching tests by name in the Tests view** [[issue](https://github.com/health-reporter/health-reporter/issues/65)]
 * Assignee: Anna
 * Time estimation: 1 hour
-
-## Presets
-
-**Create a basic layout for Manage Presets view** [[issue](https://github.com/health-reporter/health-reporter/issues/72)]
-* Assignee: Anna
-* Time estimation: 4 hours
-
-**Create a basic layout for New Preset view** [[issue](https://github.com/health-reporter/health-reporter/issues/66)]
-* Assignee: Anna
-* Time estimation: 4 hours
-
-**Implement adding new presets** [[issue](https://github.com/health-reporter/health-reporter/issues/67)]
-* Assignee: Anna
-* Time estimation: 4 hours
-
-**Implement updating presets** [[issue](https://github.com/health-reporter/health-reporter/issues/68)]
-* Assignee: Anna
-* Time estimation: 1 hour
-
-**Implement deleting presets** [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
-* Assignee: Anna
-* Time estimation: 1 hour
-
-**Implement viewing presets** [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
-* Assignee: Anna
-* Time estimation: 4 hours
-
-**Implement adding tests of a selected appraisal to a preset** [[issue](https://github.com/health-reporter/health-reporter/issues/71)]
-* Assignee: Anna
-* Time estimation: 4 hours

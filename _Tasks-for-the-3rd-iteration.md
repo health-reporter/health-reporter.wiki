@@ -74,10 +74,6 @@
 * Assignee: Hele-Andra
 * Time estimation: 4 hours
 
-**Implement adding formulas to tests** [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
-* Assignee: Hele-Andra
-* Time estimation: 8 hours
-
 ## Other
 
 **Write automated tests for at least two core use cases** [[issue](https://github.com/BA5S85/health-reporter/issues/52)]

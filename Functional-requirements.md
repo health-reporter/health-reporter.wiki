@@ -42,7 +42,10 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 18. A user after selecting an appraisal history of some client and clicking on test should see appraisal notes (if available). [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-appraisal-notes)] [[issue](https://github.com/health-reporter/health-reporter/issues/64)]
 19. A user shall be able to go back to the clients' table by clicking the 'Clients' button on the Clients appraisal history view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Going-back-to-the-clients'-view)] [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
 20. A user shall be able to add tests of a selected appraisal to a preset. [[issue](https://github.com/health-reporter/health-reporter/issues/71)]
-  
+21. A user shall be able to delete presets. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Delete-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
+22. A user shall be able to view presets when creating a new appraisal. [[use case](https://github.com/health-reporter/health-reporter/wiki/_View-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
+23. A user shall be able to rename presets. [[issue](https://github.com/health-reporter/health-reporter/issues/78)]
+
 ## Requirements related to tests
 
 [Tests view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#tests-view)
@@ -56,13 +59,6 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 26. A user shall be able to enter formulas to compute additional health indicators. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-formulas-to-compute-health-indicators)] [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
 27. A user shall be able to add new categories to the Tests view. [[issue](https://github.com/BA5S85/health-reporter/issues/53)]
 28. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
-
-## Requirements related to presets
-
-28. A user shall be able to add presets to the system. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Add-new-presets-to-the-system)] [[issue](https://github.com/health-reporter/health-reporter/issues/67)]
-29. A user shall be able to add new tests to the preset (update). [[use case](https://github.com/health-reporter/health-reporter/wiki/_Add-new-tests-to-a-preset)] [[issue](https://github.com/health-reporter/health-reporter/issues/68)]
-30. A user shall be able to delete presets. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Delete-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
-31. A user shall be able to view presets. [[use case](https://github.com/health-reporter/health-reporter/wiki/_View-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
 
 ## Requirements related to the whole system
 

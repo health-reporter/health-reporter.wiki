@@ -59,3 +59,7 @@
 **Implement searching tests by name in the Tests view** [[issue](https://github.com/health-reporter/health-reporter/issues/65)]
 * Assignee: Anna
 * Time estimation: 1 hour
+
+**Implement adding formulas to tests** [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
+* Assignee: Hele-Andra
+* Time estimation: 12 hours

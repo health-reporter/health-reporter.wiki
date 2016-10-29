@@ -57,6 +57,7 @@
 * [Letter 5](https://github.com/BA5S85/health-reporter/wiki/_Letter-5)
 * [Letter 6](https://github.com/BA5S85/health-reporter/wiki/_Letter-6)
 * [Letter 7](https://github.com/BA5S85/health-reporter/wiki/_Letter-7)
+* [Letter 8](https://github.com/BA5S85/health-reporter/wiki/_Letter-8)
 
 # Skype conversations
 

@@ -23,4 +23,4 @@ B3) A category has not been created.
 **Related mockups:**  
   
 [[images/TestsView.png]]  
-_Picture 1 - “Tests view"_
+_Picture 1 - Tests view_

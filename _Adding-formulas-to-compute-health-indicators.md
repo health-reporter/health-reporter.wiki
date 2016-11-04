@@ -1,7 +1,7 @@
-**Functional requirement**: A user shall be able to enter formulas to compute additional health indicators.
+**Functional requirement**: A user shall be able to enter formulas to compute additional health indicators. [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
   
-**Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. The following empty fields become available:  
-1) Name    
+**Precondition**: User is on the Tests view and has already clicked on the „New Test“ button. The following empty fields become available:  
+1) Name (filled in as „No Name“ by default)   
 2) Category   
 3) Description    
 4) Units  
@@ -15,24 +15,15 @@
 12) Position  
 13) Raiting word  
 14) Interpretation    
-Required fields are: 1), 4), 7), 8), 11), 12)
   
 **Primary Actor**: System user  
   
 **Main Success Scenario**:  
-1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Decimal, Position, Raiting word, Interpretation.  
-2) User enters Formula Female and Formula Male. (User can select formula varibles also from the dropdown menu from the side).   
-3) User presses the button „Create“.    
-4) New test has been made and formulas have been added to the test.  
-  
-**Extensions**:  
-A1) User forgot to enter required fields or some combination of them (Required fields are: 1), 4), 7), 8), 11), 12)) but has entered Formula Female and Formula Male.  
-A2) User presses on button „Create“.  
-A3) A new test has not been made, the system will tell the user what required fields he/she forgot to fill in. Next go on with 1).  
-B1) User changes his/her mind and doesn’t want to add a formula to the test. This is ok, because Formula Female ja Formula Male are not required fields.  
-B2) Next go on with 3).  
+1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Decimal, Position, Raiting word and Interpretation.  
+2) User enters Formula Female and Formula Male.    
+3) A new test has been saved with the entered formula.  
   
 **Related mockups:**  
   
-[[images/tests.png]]  
-_Picture 1 - “Tests view"_  
+[[images/TestsView.png]]  
+_Picture 1 - Tests view_  

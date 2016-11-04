@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to add new categories for tests. [[issue](https://github.com/health-reporter/health-reporter/issues/53)]
   
-**Precondition**: User is on the „Tests" view and has already clicked the „+“ button and then the „New category“ button. The „New category" screen opens where are:  
+**Precondition**: User is on the Tests view and has already clicked the „+“ button and then „New category“. The New category screen opens where are:  
 1) Name (a field)    
 2) Parent (a dropdown)    
 Required fields are: 1)

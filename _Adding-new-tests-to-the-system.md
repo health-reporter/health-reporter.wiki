@@ -1,7 +1,7 @@
  **Functional requirement**: A user must be able to add new tests to the system. [[issue](https://github.com/health-reporter/health-reporter/issues/23)]
   
-**Precondition**: User is on the „Tests" view and has already clicked on the button „New Test“. The following empty fields become available:   
-1) Name    
+**Precondition**: User is on the Tests view. There is at least one category already created. The user has chosen a category and clicked the „New Test“ button. The following empty fields become available:   
+1) Name (filled in as „No Name“ by default)   
 2) Category   
 3) Description    
 4) Units  
@@ -15,23 +15,14 @@
 12) Position  
 13) Raiting word  
 14) Interpretation    
-Required fields are: 1), 4), 7), 8), 11), 12)
   
 **Primary Actor**: System user  
   
 **Main Success Scenario**:  
-1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Formula Female, Formula Male, Decimal, Position, Raiting word, Interpretation.  
-2) User presses the button „Create“.  
-3) New test has been made.  
-  
-**Extensions**:  
-A1) User forgot to enter required fields or some combination of them (Required fields are: 1), 4), 7), 8), 11), 12)).  
-A2) User presses on button „Create“.  
-A3) New test has not been made, system will tell to the user what required fields he/she forgot to fill in. Next go on with 1).  
-B1) User changes his/her mind and doesn’t want to make a new test.  
-B2) User presses on the button „Back“.  
+1) User enters Name, Category, Description, Units, Ages, Weight, Norms Female, Norms Male, Formula Female, Formula Male, Decimal, Position, Raiting word and Interpretation.  
+2) A new test has been automatically added and all changes automatically saved to the database.  
   
 **Related mockups:**  
   
-[[images/tests.png]]  
-_Picture 1 - “Tests” view_
+[[images/TestsView.png]]  
+_Picture 1 - Tests view_

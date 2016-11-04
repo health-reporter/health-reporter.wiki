@@ -12,20 +12,20 @@
 
 # Mockups related to appraisals
 
-## Clients appraisal history view
+## Client Appraisal History view
   
 [[images/appraisalHistory.png]]
 
-## Select tests for appraisal view
+## Select Tests For Appraisal view
 
 [[images/selectTestsForAppraisal.png]]
 
-## New appraisal view
+## New Appraisal view
 
 [[images/newAppraisal.png]]
 
 # Mockups related to presets
 
-## Define preset view
+## Define Preset view
 
 [[images/newPreset.png]]

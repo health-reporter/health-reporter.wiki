@@ -10,7 +10,7 @@
 3) The client has been deleted.  
   
 **Extensions**:  
-A1) User changes his/her mind and doesn’t want to delete the client.  
+A1) User changes his/her mind and doesn’t want to delete the client anymore.  
 A2) User presses the „No“ button.  
 A3) The client has not been deleted.  
   

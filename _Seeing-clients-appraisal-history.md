@@ -6,7 +6,7 @@
   
 **Main Success Scenario**:  
 1) User clicks on the „Show appraisal history“ button.  
-2) The Appraisal History view opens up.   
+2) The Client Appraisal History view opens up.   
   
 **Related mockups:**  
   

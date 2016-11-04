@@ -1,6 +1,6 @@
 **Functional requirement**: A user shall be able to add new categories for tests.
   
-**Precondition**: User is on the „Tests" view and has already clicked on the button „New Category“. The "New category" screen opens where are:  
+**Precondition**: User is on the „Tests" view and has already clicked the „+“ button and then the „New category“ button. The „New category" screen opens where are:  
 1) Name (a field)    
 2) Parent (a dropdown)    
 Required fields are: 1)
@@ -17,7 +17,7 @@ A1) User forgets to enter a name for a category.
 A2) User presses the „Create“ button.  
 A3) A new category has not been made. The system will tell the user that he/she forgot to fill in the name. Next go on with 1).  
 B1) User changes his/her mind and doesn’t want to create a test category anymore.  
-B2) User presses the „Cancel“ button.
+B2) User presses the „Cancel“ button.  
 B3) A category has not been created.
   
 **Related mockups:**  

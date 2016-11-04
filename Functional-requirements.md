@@ -16,7 +16,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 
 ## Requirements related to clients
 
-[Clients table view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-table-view)
+[Mockups](https://github.com/health-reporter/health-reporter/wiki/Mockups#mockups-related-to-clients)
   
 1. A user shall be able to add new clients to the system. [[use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system)] [[issue](https://github.com/BA5S85/health-reporter/issues/15)]
 2. A user shall be able to update client information (first and last name, group name, email, gender, date of birth). [[use case](https://github.com/BA5S85/health-reporter/wiki/_Updating-Client-information)] [[issue](https://github.com/BA5S85/health-reporter/issues/27)]  
@@ -28,7 +28,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 
 ## Requirements related to appraisals
 
-[Clients appraisal history view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#clients-appraisal-history-view)
+[Mockups](https://github.com/health-reporter/health-reporter/wiki/Mockups#mockups-related-to-appraisals)
   
 9. A user shall be able to see client’s full name, age, gender and group name on Clients appraisal history view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Viewing-client%E2%80%99s-full-name,-age,-gender-and-group-name-on-appraisal-history-view)] [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
 10. A user shall be able to add new appraisals of the selected client to the Clients appraisal history view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-appraisals-of-the-selected-client)] [[issue](https://github.com/health-reporter/health-reporter/issues/48)]
@@ -48,7 +48,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 
 ## Requirements related to tests
 
-[Tests view mockup](https://github.com/BA5S85/health-reporter/wiki/Mockups#tests-view)
+[Mockups](https://github.com/health-reporter/health-reporter/wiki/Mockups#mockups-related-to-tests)
   
 20. A user should see the total number of tests. [[use case] (https://github.com/health-reporter/health-reporter/wiki/_Showing-total-number-of-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/25)]
 21. A user must be able to add new tests to the system. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-tests-to-the-system)] [[issue](https://github.com/BA5S85/health-reporter/issues/23)]
@@ -57,7 +57,7 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 24. A user shall be able to view their tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-inserted-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
 25. A user shall be able to search tests by name. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Searching-tests)] [[issue](https://github.com/health-reporter/health-reporter/issues/65)]
 26. A user shall be able to enter formulas to compute additional health indicators. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-formulas-to-compute-health-indicators)] [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
-27. A user shall be able to add new categories to the Tests view. [[issue](https://github.com/BA5S85/health-reporter/issues/53)]
+27. A user shall be able to add new categories for tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-categories)] [[issue](https://github.com/BA5S85/health-reporter/issues/53)]
 28. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
 
 ## Requirements related to the whole system

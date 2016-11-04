@@ -1,4 +1,4 @@
-**Functional requirement**: A user shall be able to search tests by name.
+**Functional requirement**: A user shall be able to search tests by name. [[issue](https://github.com/health-reporter/health-reporter/issues/65)]
   
 **Precondition**: User is on the Tests view.  
   

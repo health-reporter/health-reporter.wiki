@@ -32,10 +32,4 @@ was changed to
 
 Added a new requirement:
 
-> A user shall be able to add tests of a selected appraisal to a preset.
-
-### 3
-
-Added a new requirement:
-
 > A user shall be able to add new categories to the Tests view.

@@ -23,7 +23,7 @@ Required is at least one selected test or a preset.
 **Extensions**:  
 A1) User does not enter an appraiser's name and/or a date of an appraisal.  
 A2) User presses the „Next“ button.  
-A3) The system notifies the user that both fields must be entered. Next go on with 2).
+A3) The system notifies the user that both fields must be entered. Next go on with 2).  
 B1) User does not choose any tests nor presets.  
 B2) User clicks „Create“.  
 B3) The system notifies the user that at least one test or preset must be selected. Next go on with 4).  

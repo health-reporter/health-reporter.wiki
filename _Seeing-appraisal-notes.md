@@ -1,4 +1,4 @@
-**Functional requirement**: A user after selecting an appraisal history of some client and clicking on test should see appraisal notes (if available).
+**Functional requirement**: A user after selecting an appraisal history of some client and clicking on test should see appraisal notes (if available). [[issue](https://github.com/health-reporter/health-reporter/issues/64)]
 
 **Precondition**: User has selected a client from the Clients table. The "Clients appraisal history" view has opened.
 

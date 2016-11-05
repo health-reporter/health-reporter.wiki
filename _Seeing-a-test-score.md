@@ -1,4 +1,4 @@
-**Functional requirement**: A user after selecting an appraisal history of some client and clicking on appraisal should see the test score in a scale next to the rating scale.
+**Functional requirement**: A user after selecting an appraisal history of some client and clicking on appraisal should see the test score in a scale next to the rating scale. [[issue](https://github.com/health-reporter/health-reporter/issues/62)]
 
 **Precondition**: User has selected a client from the Clients table. The "Clients appraisal history" view has opened.
 

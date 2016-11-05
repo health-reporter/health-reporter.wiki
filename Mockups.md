@@ -24,6 +24,6 @@
 
 [[images/NewAppraisalStep1View.png]]
 
-## New Appraisal view: Step 2
+## New Appraisal view: Step 2 (also Select Tests for Appraisal view)
 
 [[images/NewAppraisalStep2View.png]]

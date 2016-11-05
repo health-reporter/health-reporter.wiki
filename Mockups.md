@@ -10,19 +10,23 @@
   
 [[images/TestsView.png]]
 
+## New Category view
+  
+[[images/NewCategoryView.png]]
+
 # Mockups related to appraisals
 
 ## Client Appraisal History view
   
 [[images/appraisalHistory.png]]
 
-## Select Tests For Appraisal view
+## New Appraisal view: Step 1
 
-[[images/selectTestsForAppraisal.png]]
+[[images/NewAppraisalStep1View.png]]
 
-## New Appraisal view
+## New Appraisal view: Step 2
 
-[[images/newAppraisal.png]]
+[[images/NewAppraisalStep2View.png]]
 
 # Mockups related to presets
 

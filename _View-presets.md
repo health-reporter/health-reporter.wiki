@@ -1,15 +1,14 @@
-**Functional requirement**: A user shall be able to view presets.   
+**Functional requirement**: A user shall be able to view presets when creating a new appraisal. [[issue](https://github.com/health-reporter/health-reporter/issues/70)]   
   
-**Precondition**: User is on the „Tests Main Table“ view.   
+**Precondition**: User is on the New Appraisal view: Step 2.   
   
 **Primary Actor**: System user  
   
 **Main Success Scenario**:  
-1) User presses the "Manage presets" button.  
-2) "Manage presets" view is opened with a list of all the presets.  
+1) The list with all the presets are shown in the right part of the screen.  
 
 **Related mockups**:
 
-[[images/managePresets.png|width=700px]]
+[[images/NewAppraisalStep2View.png]]
 
-_Picture 1 - “Manage presets” view_
+_Picture 1 - New Appraisal view: Step 2_

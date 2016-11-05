@@ -66,3 +66,6 @@
 * [September 16, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-16,-2016)
 * [September 17, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-17,-2016)
 * [September 18, 2016](https://github.com/BA5S85/health-reporter/wiki/_September-18,-2016)
+* [November 1, 2016](https://github.com/health-reporter/health-reporter/wiki/_November-1st,-2016)
+* [November 3, 2016](https://github.com/health-reporter/health-reporter/wiki/_November-3rd,-2016)
+* [November 5, 2016](https://github.com/health-reporter/health-reporter/wiki/_November-5th,-2016)

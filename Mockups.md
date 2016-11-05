@@ -27,9 +27,3 @@
 ## New Appraisal view: Step 2
 
 [[images/NewAppraisalStep2View.png]]
-
-# Mockups related to presets
-
-## Define Preset view
-
-[[images/newPreset.png]]

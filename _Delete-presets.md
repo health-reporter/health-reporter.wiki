@@ -1,4 +1,4 @@
-**Functional requirement**: A user shall be able to delete presets when creating a new appraisal.   
+**Functional requirement**: A user shall be able to delete presets when creating a new appraisal. [[issue](https://github.com/health-reporter/health-reporter/issues/69)]   
   
 **Precondition**: User is on the New Appraisal view: Step 2 and has already chosen a preset to delete from a list of all the presets. The "Delete" button (trash bin icon) appears under the list.  
   

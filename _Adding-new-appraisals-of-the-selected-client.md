@@ -18,7 +18,9 @@ Both inputs are required.
 Required is at least one selected test or a preset.  
 4) User chooses the necessary tests and/or presets.  
 5) User clicks the „Create“ button.  
-6) A new appraisal with the selected tests and/or presets has been created.
+6) A new appraisal with the selected tests and/or presets has been created. The user is taken back to the Client Appraisal History view, where the column with the newly selected tests is added. All cells in the newly added column are empty and awaiting the user's input.  
+7) The user enters his/her measurements in the appropriate cells.  
+8) The program automatically saves every change as the user types.
 
 **Extensions**:  
 A1) User does not enter an appraiser's name and/or a date of an appraisal.  

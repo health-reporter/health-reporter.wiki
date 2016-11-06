@@ -19,6 +19,7 @@
 ## Clients view
 
 After talking to the client we decided to change totally clients view, so we redid this part of the application.  
+    
 **New client view implementation** [[issue](https://github.com/health-reporter/health-reporter/issues/88)]
 * Assignee: Kristiina
 * Time estimation: 24 hours

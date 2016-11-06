@@ -16,29 +16,17 @@
 
 # Development
 
-## Clients appraisal history view
+## Clients view
 
-**Create a basic layout for the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/18)]
+After talking to the client we decided to change totally clients view, so we redid this part of the application.  
+**New client view implementation** [[issue](https://github.com/health-reporter/health-reporter/issues/88]
 * Assignee: Kristiina
-* Time estimation: 8 hours
+* Time estimation: 24 hours
 
-**Implement showing clients' info in the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/19)]
-* Assignee: Kristiina
-* Time estimation: 2 hours
+**Resizable, screen-friendly design for clients and tests view** [[issue](https://github.com/health-reporter/health-reporter/issues/89]
+* Assignee: Kristiina, Hele-Andra
+* Time estimation: 8 h
 
-**Implement going back to the clients' table from the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
-* Assignee: Kristiina
-* Time estimation: 1 hour
-
-**Implement showing the units of the measurements in the Clients appraisal history view** [[issue](https://github.com/BA5S85/health-reporter/issues/45)]
-* Assignee: Kristiina
-* Time estimation: 4 hours
-
-## New appraisal view
-
-**Create a layout for the New appraisal view** [[issue](https://github.com/BA5S85/health-reporter/issues/47)]
-* Assignee: Kristiina
-* Time estimation: 8 hours
 
 ## Tests view
 

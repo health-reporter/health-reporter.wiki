@@ -47,6 +47,10 @@
 
 ## Added features
 
+### "Clients" tab
+
+1. Added a functionality to open the "Client Appraisal History" screen from the "Clients" tab.
+
 ### "Tests" tab
 
 1. Completed a functionality to show tests in the "Tests" tab.
@@ -58,6 +62,21 @@
 7. Added a "Rating" column for the norms table in the "Tests" tab.
 8. Added a functionality to update ratings in "Tests" tab.
 9. Added a functionality to search tests by name in the "Tests" tab.
+
+### "Client Appraisal History" screen
+
+1. Added a label showing the first name, last name, age and gender of a selected client in the "Client Appraisal History" screen.
+1. Added a functionality to go back from the "Client Appraisal History" screen to the "Clients" tab.
+2. Added a functionality to go to the "Select Tests for Appraisal" screen from the "Client Appraisal History" screen and back.
+3. Added a functionality to go to the "New Appraisal view: Step 1" screen from the "Client Appraisal History" screen and back.
+
+### "Select Tests for Appraisal" screen
+
+1. Added a functionality to select tests for an appraisal in the "Select Tests for Appraisal" screen. You cannot do anything else with them though.
+
+### "New Appraisal view: Step 1" screen
+
+1. Added a functionality to insert an appraiser's name and choose a date of an appraisal in the "New Appraisal view: Step 1" screen. You cannot do anything else yet.
 
 ## Fixed bugs
 
@@ -71,4 +90,7 @@
 
 1. Application crashes when rating/meaning combobox dropdown is open and user changes gender tab. [[issue](https://github.com/health-reporter/health-reporter/issues/97)]
 2. Change in clients view genders dropdownlist values from 1/0 to Male/Female. (in database values are saved as 1/0 according to the gender) [[issue](https://github.com/health-reporter/health-reporter/issues/98)]
-3. In test view user can't enter decimals to score column (NormF/NormM) [[issue](https://github.com/health-reporter/health-reporter/issues/99)]
+3. In test view user can't enter decimals to score column (NormF/NormM). [[issue](https://github.com/health-reporter/health-reporter/issues/99)]
+4. After returning from the Client Appraisal History view to the Clients view, the gender of the selected client is reset. [[issue](https://github.com/health-reporter/health-reporter/issues/100)]
+5. The "Select Tests for Appraisal" screen and the logic behind it are implemented only partially.
+6. The "New Appraisal view: Step 1" screen and the logic behind it are also not yet fully finished.

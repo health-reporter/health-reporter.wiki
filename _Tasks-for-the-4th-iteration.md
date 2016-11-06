@@ -14,6 +14,7 @@
 
 ## Clients appraisal history view
 
+
 **Implement showing overall ratings for health categories (in percents) in the Clients appraisal history view** [[issue](https://github.com/health-reporter/health-reporter/issues/60)]
 * Assignee: Hele-Andra
 * Time estimation: 8 hours

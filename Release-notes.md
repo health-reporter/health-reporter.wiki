@@ -51,7 +51,7 @@
 
 1. Completed a functionality to show tests in the "Tests" tab.
 2. Completed a functionality to add new tests to the system from the "Tests" tab. Press the ![](http://s13.radikal.ru/i186/1611/3c/8b643c9de46a.png) button, and then choose "New test" to do so.
-3. To add new ratings to the system, press the ![](http://s13.radikal.ru/i186/1611/3c/8b643c9de46a.png) button, and then choose "New age group".
+3. Completed a functionality to add new ratings to the system. Press the ![](http://s13.radikal.ru/i186/1611/3c/8b643c9de46a.png) button, and then choose "New age group" to do so.
 4. Added a functionality to delete tests from the "Tests" tab. To do so, press the ![](http://s018.radikal.ru/i519/1611/2b/24225ca51373.png) button at the bottom of the "Tests" tab.
 5. Added a functionality to update tests' data in the "Tests" tab. Just select a test you want to update with your mouse and make changes. The changes will be saved automatically.
 6. Finished a functionality to show test categories and subcategories in the "Tests" tab.

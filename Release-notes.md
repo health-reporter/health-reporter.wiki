@@ -69,3 +69,4 @@
 ## Known issues
 
 1. Application crashes when rating/meaning combobox dropdown is open and user changes gender tab. [[issue](https://github.com/health-reporter/health-reporter/issues/97)]
+2. Change in clients view genders dropdownlist values from 1/0 to Male/Female. (in database values are saved as 1/0 according to the gender) [[issue](https://github.com/health-reporter/health-reporter/issues/98)]

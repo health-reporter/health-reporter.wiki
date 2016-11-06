@@ -1,4 +1,6 @@
-We are using [AppVeyor](https://www.appveyor.com/) as our CI environment.
+We are using [AppVeyor](https://www.appveyor.com/) as our CI environment.  
+  
+How to run app: introductions can be found from [here, Readme.md](https://github.com/health-reporter/health-reporter)
 
 With every push, it
 

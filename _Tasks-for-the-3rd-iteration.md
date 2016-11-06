@@ -19,11 +19,11 @@
 ## Clients view
 
 After talking to the client we decided to change totally clients view, so we redid this part of the application.  
-**New client view implementation** [[issue](https://github.com/health-reporter/health-reporter/issues/88]
+**New client view implementation** [[issue](https://github.com/health-reporter/health-reporter/issues/88)]
 * Assignee: Kristiina
 * Time estimation: 24 hours
 
-**Resizable, screen-friendly design for clients and tests view** [[issue](https://github.com/health-reporter/health-reporter/issues/89]
+**Resizable, screen-friendly design for clients and tests view** [[issue](https://github.com/health-reporter/health-reporter/issues/89)]
 * Assignee: Kristiina, Hele-Andra
 * Time estimation: 8 h
 

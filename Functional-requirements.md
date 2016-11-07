@@ -25,7 +25,8 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 5. A user should see the total number of clients on the Clients view. [[use case]( https://github.com/health-reporter/health-reporter/wiki/_Showing-total-number-of-clients)] [[issue](https://github.com/BA5S85/health-reporter/issues/17)]
 6. A user should see all clients' information - first name, last name, group name, email, gender and date of birth - on the Clients view. [[use case]( https://github.com/health-reporter/health-reporter/wiki/_Seeing-clients-information)] [[issue](https://github.com/BA5S85/health-reporter/issues/16)]
 7. A user should be able to go from the Clients view to the Client Appraisal History view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-clients-appraisal-history)] [[issue](https://github.com/BA5S85/health-reporter/issues/46)] 
-
+8. A user shall be able to add new client groups to the system. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-client-groups-to-the-system)]
+  
 ## Requirements related to appraisals
 
 [Mockups](https://github.com/health-reporter/health-reporter/wiki/Mockups#mockups-related-to-appraisals)

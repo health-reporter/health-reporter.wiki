@@ -1,1 +1,13 @@
-...
+Automated UI tests use Teststack.White framework, which basically is a wrapper for Microsofts's UIAutomation library.
+[(https://github.com/TestStack/White)]
+
+At the moment we have automated UI tests for 4 core use cases:
+
+Adding clients [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-client-groups-to-the-system)]
+
+Adding users [[use case](https://github.com/BA5S85/health-reporter/wiki/_Adding-new-clients-to-the-system)]
+
+Adding test categories [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-categories)]
+
+Adding tests [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-tests-to-the-system)]
+

@@ -8,9 +8,9 @@
 1) User can change name "Untiteled group" to the name he/she wants.
 
 **Extensions**:  
-1.1) If user wants then he/she can delete group with right click on the group, and then selecting "Delete".
-1.2) Next go on with 1)
-2.1) If user wants then he/she can rename group with right click on the group, and then selecting "Rename".
+1.1) If user wants then he/she can delete group with right click on the group, and then selecting "Delete".  
+1.2) Next go on with 1)    
+2.1) If user wants then he/she can rename group with right click on the group, and then selecting "Rename".  
   
 **Related mockups:**  
   

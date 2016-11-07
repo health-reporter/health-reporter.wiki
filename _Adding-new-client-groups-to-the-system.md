@@ -1,4 +1,4 @@
- **Functional requirement**: A user shall be able to add new client groups to the system. [[issue](https://github.com/health-reporter/health-reporter/issues/15)]
+ **Functional requirement**: A user shall be able to add new client groups to the system. [[issue](https://github.com/health-reporter/health-reporter/issues/88)]
   
 **Precondition**: User is on the Clients view, has clicked the „+“ button and then on „New group“. New group with the name "untiteled group" is added to the left tab on the clients main view and that name is active. 
   

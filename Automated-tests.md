@@ -1,5 +1,5 @@
 Automated UI tests use Teststack.White framework, which basically is a wrapper for Microsofts's UIAutomation library.
-[(https://github.com/TestStack/White)]
+[[link](https://github.com/TestStack/White)]
 
 At the moment we have automated UI tests for 4 core use cases:
 

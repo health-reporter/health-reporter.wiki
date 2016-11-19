@@ -4,6 +4,7 @@ We are reviewing [Health Reporter Part 3 (Android)](https://github.com/RainVagel
 
 > Pull the code from the source code repository, build it and analyze the source code. List the bugs you found, design issues, antipatterns, inefficient code, etc.
 
+## Code quality
 Overall the code is well written and follows object oriented programming patterns and Java coding conventions. We didn't find any major flaws in the code, however we do have some suggestions.
 
 * There was a lot of code that had been commented out. And while commenting your code is usually a good thing, leaving old, not used code in there as comments can make the files bloated and hard to read. Besides, the old versions exist in the versioning system anyway, so they don't have to be held in comments.
@@ -11,6 +12,10 @@ Overall the code is well written and follows object oriented programming pattern
 * There exist classes InsertGroupActivity and InsertGroupActivity2 - these are not good names for classes. InsertGroupActivity2 should be renamed to something more descriptive
 * We found some instances where variables had been declared, but were never used
 * A lot of the logging messages were in estonian while comments and variable were in english. It would be better to stick to one language
+
+## Bugs and UX
+Overall the UI is easy to learn and follow, but there were a few things:
+* When using the search functionality, you have to press "Back" twice to get away from the search results screen.
 
 # Installation test
 

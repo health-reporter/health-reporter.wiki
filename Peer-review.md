@@ -23,7 +23,7 @@ We have tried installing and running the app using two different approaches.
 3. Navigated to the folder where the extracted files are.
 4. Ensured that the connected device is listed after the `adb devices` command has been executed in the Windows command prompt.
 5. Executed the `adb install app-debug.apk` command.
-6. Got "Failure [INSTALL_FAILED_OLDER_SDK]" error. Tried the same with several newer devices, still had the same problem. Finally managed to install the apk to the AVD with SDK version 24.
+6. Got "Failure [INSTALL_FAILED_OLDER_SDK]" error. Tried the same with several newer devices, still had the same problem. Finally opened the module build.gradle file and found what the minimum SDK version is. Installed the apk to the AVD with SDK version 24.
 7. After "Success" message has been shown, found the app from the menu and run it.
 
 **Verdict**: it would be nice if somewhere in the wiki or in the README the minimum SDK version for an Android device was mentioned.

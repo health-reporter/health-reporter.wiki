@@ -1,4 +1,4 @@
-We are reviewing [Health Reporter Part 3 (Android)](https://github.com/RainVagel/Health-Reporter-Android) application.
+We are reviewing [Health Reporter Part 3 (Android)](https://github.com/RainVagel/Health-Reporter-Android) application as a peer project.
 
 # Code review
 

@@ -7,7 +7,7 @@ We are reviewing [Health Reporter Part 3 (Android)](https://github.com/RainVagel
 The code is well written and follows object oriented programming patterns and Java coding conventions. We didn't find any major flaws in the code, however we do have some minor suggestions.
 
 * There was a lot of code that had been commented out. And while commenting your code is usually a good thing, leaving old, not used code in there as comments can make the files bloated and hard to read. Besides, the old versions exist in the versioning system anyway, so they don't have to be held in comments.
-* Some test files seem to be redundat - all of the code that runs the tests had been commented out
+* Some test files seem to be redundant - all of the code that runs the tests had been commented out
 
 # Installation test
 

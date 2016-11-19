@@ -1,18 +1,30 @@
-###Peer review
+We are reviewing [Health Reporter Part 3 (Android)](https://github.com/RainVagel/Health-Reporter-Android) application.
 
-https://github.com/RainVagel/Health-Reporter-Android
+# Code review
 
-## Code review
-Pull the code from the source code repository, build it and analyze the source code. List the bugs you found, design issues, antipatterns, inefficient code, etc.
+> Pull the code from the source code repository, build it and analyze the source code. List the bugs you found, design issues, antipatterns, inefficient code, etc.
 
-## Installation test
-From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.
+# Installation test
 
-1. Installed android studio (https://developer.android.com/studio/index.html)
-1. Pulled master branch and imported it as gradle project
-1. Got "Failed to find Build Tools revision 24.0.2" error and installed the tools
-1. Created emulation device (Nexus 5)
-1. After building, the app works in Android Studio emulation
+We have tried installing and running the app using two different approaches. We encountered no problems whatsoever with either approach.
 
-## Acceptance test
-Taking requirements into account, check the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this.
+## Cloning the code and running the app with Android Studio
+
+1. Downloaded and installed the latest version of [Android Studio](https://developer.android.com/studio/index.html).
+2. Cloned the code from master branch and imported it as a gradle project in Android Studio.
+3. Got "Failed to find Build Tools revision 24.0.2" error. To solve it, installed the necessary tools.
+4. Created an Android Virtual Device (Nexus 5) with SDK version 24.
+5. Built and run the app. Everything worked without any problems.
+
+## Installing an apk
+
+1. Downloaded the [release](https://www.dropbox.com/s/4icw7oj3lelbj0t/Health_Reporter_1-2.zip?dl=0).
+2. Extracted the .zip archive.
+3. Navigated to the folder where the extracted files are.
+4. Ensured that the connected device is listed after the `adb devices` command has been executed in the Windows command prompt.
+5. Executed the `adb install app-debug.apk` command.
+6. After "Success" message has been shown, found the app from the menu and run it.
+
+# Acceptance test
+
+> Taking requirements into account, check the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this.

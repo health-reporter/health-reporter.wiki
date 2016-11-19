@@ -11,6 +11,7 @@ From the source code, get the application up and running in your environment. De
 1. Installed android studio (https://developer.android.com/studio/index.html)
 1. Pulled master branch and imported it as gradle project
 1. Got "Failed to find Build Tools revision 24.0.2" error and installed the tools
+1. Created emulation device (Nexus 5)
 1. After building, the app works in Android Studio emulation
 
 ## Acceptance test

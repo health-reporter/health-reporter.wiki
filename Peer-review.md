@@ -2,25 +2,26 @@ We are reviewing [Health Reporter Part 3 (Android)](https://github.com/RainVagel
 
 # Code review
 
-> Pull the code from the source code repository, build it and analyze the source code. List the bugs you found, design issues, antipatterns, inefficient code, etc.
-
 ## Code quality
-Overall the code is well written and follows object oriented programming patterns and Java coding conventions. We didn't find any major flaws in the code, however we do have some suggestions.
 
-* There was a lot of code that had been commented out. And while commenting your code is usually a good thing, leaving old, not used code in there as comments can make the files bloated and hard to read. Besides, the old versions exist in the versioning system anyway, so they don't have to be held in comments.
-* Some test files seem to be redundant - all of the code that runs the tests had been commented out
-* There exist classes InsertGroupActivity and InsertGroupActivity2 - these are not good names for classes. InsertGroupActivity2 should be renamed to something more descriptive
-* We found some instances where variables had been declared, but were never used
-* A lot of the logging messages were in estonian while comments and variable were in english. It would be better to stick to one language
+Overall, the code is well written and follows object-oriented programming patterns and Java coding conventions. We did not find any major flaws in the code, however, we do have some suggestions.
+
+* There was a lot of code that had been commented out. While commenting your code is usually a good thing, leaving old, not used code in there as comments can make the files bloated and hard to read. Besides, the old versions exist in the versioning system anyway, so they don't have to be held in comments.
+* Some test files seem to be redundant - all of the code that runs the tests had been commented out.
+* There exist classes InsertGroupActivity and InsertGroupActivity2 - the second is not a good name for a class. InsertGroupActivity2 should be renamed to something more descriptive.
+* We found some instances where variables had been declared, but were never used.
+* A lot of the logging messages were in Estonian, while comments and variable were in English. It would be better to stick to one language.
 
 ## Bugs and UX
+
 As far as viewing tests, the UI works pretty well and is fast, but adding test results has some issues.
+
 * When using the search functionality, you have to press "Back" twice to get away from the search results screen.
-* Having the "+" button always visible is a bit confusing. When I'm in the "GROUPS" tab, I expect it to add a group, but still adds a used. Maybe it should be hidden in the groups tab?
-* When you press the "+" button, it should probably say something like "Choose group to add the user to". Right now, it's confusing when you press the add button and instead of a form, a list of groups pops up with no directions on what you have to do.
-* When updating a test result, the value is always 0 at start. Should probably be at the previous value.
-* Sometimes, when updating a test result, the update would not save and I get no error message about why it didn't save (did I pick invalid value or something?)
-* When updating test results on person, I couldn't figure out a way to get out of the tests view. The only way to it, was pressing the back button, but that also cycled through all the edits I had done. So when I had edited 5 tests, I had to press back 6 times. This is definitely not acceptable behavior.
+* Having the "+" button always visible is a bit confusing. When the user in the "GROUPS" tab, he/she expects it to add a group, but still adds a user. Maybe it should be hidden in the groups tab?
+* When you press the "+" button, it should probably say something like "Choose group to add the user to". Right now, it is confusing, when you press the add button and instead of a form, a list of groups pops up with no directions on what you have to do next.
+* When updating a test result, the value is always 0 at the start. It should probably be at the previous value.
+* Sometimes, when updating a test result, the update would not get saved and the user gets no error messages about why it didn't save anything.
+* When updating test results, we could not figure out a way to get out of the tests view. The only way to it was pressing the back button, but that cycled through all the edits we had done. So when we had edited 5 tests, we had to press back 6 times. This is definitely not an acceptable behavior.
 
 # Installation test
 
@@ -48,4 +49,35 @@ We have tried installing and running the app using two different approaches.
 
 # Acceptance test
 
-> Taking requirements into account, check the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this.
+The majority of the features that are supposed to work in the latest release do indeed work. However, there is one inconsistency between the requirements and the actual behaviour that does not seem to be listed in the issue tracker nor release notes.
+
+## Verified
+
+We have verified that the following functional requirements correspond to the functionalities supported in the latest release (with constraints listed in parentheses):
+
+**Requirements related to clients**
+
+1. User has to be able to add a new client (right now only one client can be added).
+2. User has to be able to edit a client.
+3. User has to be able to search for clients.
+4. User has to be able to view clients' list.
+5. User has to be able to order the clients' list.
+
+**Requirements related to client groups**
+
+1. User has to be able to create a new client group (currently you can not select clients to be added to the group).
+2. User has to be able to search for client groups.
+
+**Requirements related to test results**
+
+1. User has to be able to view test results.
+
+## Could not verify
+
+We could not, however, verify that the following requirement is implemented as supposed to:
+
+**Requirements related to test results**
+
+1. User has to be able to change test results.
+
+According to the project's [use case page for tests](https://github.com/RainVagel/Health-Reporter-Android/wiki/Tests), release notes for [second](https://github.com/RainVagel/Health-Reporter-Android/wiki/Release-Notes1) and [third](https://github.com/RainVagel/Health-Reporter-Android/wiki/Release-Notes2) iteration, and issues in the issue tracker, changing test results is considered to be implemented fully. However, it still has several bugs. Please refer to the last 3 [bugs](https://github.com/health-reporter/health-reporter/wiki/Peer-review#bugs-and-ux) we have found while reviewing your code to get more information on the bugs.

@@ -10,6 +10,7 @@ Overall the code is well written and follows object oriented programming pattern
 * Some test files seem to be redundant - all of the code that runs the tests had been commented out
 * There exist classes InsertGroupActivity and InsertGroupActivity2 - these are not good names for classes. InsertGroupActivity2 should be renamed to something more descriptive
 * We found some instances where variables had been declared, but were never used
+* A lot of the logging messages were in estonian while comments and variable were in english. It would be better to stick to one language
 
 # Installation test
 

@@ -7,9 +7,8 @@
 * Select a project to peer-review _12 November_
 * Peer reviews due _21 November_
 * Peer-review responses due _5 December_
-* [4th iteration]() _5 December_
+* [4th iteration](https://github.com/health-reporter/health-reporter/wiki/4th-iteration) _5 December_
 * Final Demo Day _14 December_
-
 
 # Other
 * [Communication with the client](https://github.com/BA5S85/health-reporter/wiki/Communication-with-the-client)

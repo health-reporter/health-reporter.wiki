@@ -6,7 +6,7 @@ We are reviewing [Health Reporter Part 3 (Android)](https://github.com/RainVagel
 
 # Installation test
 
-We have tried installing and running the app using two different approaches. We encountered no problems whatsoever with either approach.
+We have tried installing and running the app using two different approaches.
 
 ## Cloning the code and running the app with Android Studio
 
@@ -23,7 +23,7 @@ We have tried installing and running the app using two different approaches. We 
 3. Navigated to the folder where the extracted files are.
 4. Ensured that the connected device is listed after the `adb devices` command has been executed in the Windows command prompt.
 5. Executed the `adb install app-debug.apk` command.
-6. After "Success" message has been shown, found the app from the menu and run it.
+6. After "Success" message has been shown, found the app from the menu and run it. No problems were encountered.
 
 # Acceptance test
 

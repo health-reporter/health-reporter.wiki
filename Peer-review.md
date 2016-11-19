@@ -14,6 +14,7 @@ Overall the code is well written and follows object oriented programming pattern
 * A lot of the logging messages were in estonian while comments and variable were in english. It would be better to stick to one language
 
 ## Bugs and UX
+As far as viewing tests, the UI works pretty well and is fast, but adding test results has some issues.
 * When using the search functionality, you have to press "Back" twice to get away from the search results screen.
 * Having the "+" button always visible is a bit confusing. When I'm in the "GROUPS" tab, I expect it to add a group, but still adds a used. Maybe it should be hidden in the groups tab?
 * When you press the "+" button, it should probably say something like "Choose group to add the user to". Right now, it's confusing when you press the add button and instead of a form, a list of groups pops up with no directions on what you have to do.

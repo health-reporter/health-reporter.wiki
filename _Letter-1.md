@@ -12,7 +12,7 @@ Now I’ll list the software's main tasks, and the tables associated with those 
 
 Each table needs "updated” and “uploaded” fields for syncing. For your projects, you can ignore the “uploaded” fields. But set “updated” to the current date/time whenever you save a record.
 
-1. Add a new client, or select an existing client.
+**1) Add a new client, or select an existing client.**
 
 CLIENTS Table
 
@@ -36,7 +36,7 @@ updated (data/time)
 uploaded (data/time)
 
 
-2. Choose the tests that comprise the client’s assessment. (For existing clients, who already have tests associated with them, this step might not be necessary.)
+**2) Choose the tests that comprise the client’s assessment. (For existing clients, who already have tests associated with them, this step might not be necessary.)**
 
 TESTS Table
 
@@ -111,7 +111,8 @@ A list of test IDs: testID#testID#testID#testID#testID#testID#testID#testID#test
 A ‘preset’ lets users quickly choose a group of tests for a new client. Users create presets by saving the test IDs of the currently selected client to the Presets table, and giving it a name.
 
 
-3. Record the test results.
+**3) Record the test results.**
+
 RESULTS Table
 
 clientID (UUID)

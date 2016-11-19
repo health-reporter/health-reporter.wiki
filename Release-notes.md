@@ -41,7 +41,7 @@
 1. Gave a completely new look and feel to the "Clients" and "Tests" tabs.
 2. Application now saves changes in the "Tests" and "Clients" tabs automatically. You do not need to press "Update", "Save" or "Cancel" buttons anymore.
 3. Instead of inserting rating words manually in the "Tests" tab, you can now choose them from a drop-down menu.
-4. Removed the "New test", "New age group" and "New category" buttons from the "Tests" tab and placed them inside one single button (![](http://s13.radikal.ru/i186/1611/3c/8b643c9de46a.png)) that lets you do everything from one place.
+4. Removed the "New test", "New age group" and "New category" buttons from the "Tests" tab and placed them inside one single button (![](http://i.imgur.com/qTJmQK3.png)) that lets you do everything from one place.
 5. Removed radio buttons for genders and age ranges and put tab controls instead in the "Tests" tab.
 6. The "New category" screen that opens from the "Tests" view does not span the whole window anymore. You can now see the underlying content.
 
@@ -54,8 +54,8 @@
 ### "Tests" tab
 
 1. Completed a functionality to show tests in the "Tests" tab.
-2. Completed a functionality to add new tests to the system from the "Tests" tab. Press the ![](http://s13.radikal.ru/i186/1611/3c/8b643c9de46a.png) button, and then choose "New test" to do so.
-3. Completed a functionality to add new ratings to the system. Press the ![](http://s13.radikal.ru/i186/1611/3c/8b643c9de46a.png) button, and then choose "New age group" to do so.
+2. Completed a functionality to add new tests to the system from the "Tests" tab. Press the ![](http://i.imgur.com/qTJmQK3.png) button, and then choose "New test" to do so.
+3. Completed a functionality to add new ratings to the system. Press the ![](http://i.imgur.com/qTJmQK3.png) button, and then choose "New age group" to do so.
 4. Added a functionality to delete tests from the "Tests" tab. To do so, press the ![](http://s018.radikal.ru/i519/1611/2b/24225ca51373.png) button at the bottom of the "Tests" tab.
 5. Added a functionality to update tests' data in the "Tests" tab. Just select a test you want to update with your mouse and make changes. The changes will be saved automatically.
 6. Finished a functionality to show test categories and subcategories in the "Tests" tab.

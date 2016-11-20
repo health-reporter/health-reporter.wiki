@@ -48,6 +48,20 @@
 
 [Conversation notes](https://docs.google.com/document/d/1d5d3iIESXReMU3sXoSEtGM0cdyvdVcYRPVU2fLfy5nE/edit?usp=sharing)
 
+## 4th iteration
+
+### 4th meeting
+
+**Date:** 21.11.2016
+
+**Time:** 09.00 - ??.?? (?? hour ?? minutes)
+
+**Participants:** the client, the whole team
+
+**Via:** personally (at Liivi 2, Tartu)
+
+[Conversation notes](https://docs.google.com/document/d/19r_HXTyEeeQIDxSkonTuK_y7YQMT-PtedvWiI2xztHQ/edit?usp=sharing)
+
 # Emails from the client
 
 * [Letter 1](https://github.com/BA5S85/health-reporter/wiki/_Letter-1)

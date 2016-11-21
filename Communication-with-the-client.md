@@ -54,7 +54,7 @@
 
 **Date:** 21.11.2016
 
-**Time:** 09.00 - ??.?? (?? hour ?? minutes)
+**Time:** 09.00 - 10.12 (1 hour 12 minutes)
 
 **Participants:** the client, the whole team
 

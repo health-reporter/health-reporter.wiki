@@ -1,6 +1,6 @@
-**Functional requirement**: A user shall be able to delete presets when creating a new appraisal. [[issue](https://github.com/health-reporter/health-reporter/issues/69)]   
+**Functional requirement**: A user shall be able to delete presets when adding tests to appraisals. [[issue](https://github.com/health-reporter/health-reporter/issues/69)]   
   
-**Precondition**: User is on the New Appraisal view: Step 2 and has already chosen a preset to delete from a list of all the presets. The "Delete" button (trash bin icon) appears under the list.  
+**Precondition**: User is on the Select Tests for Appraisal view and has already chosen a preset to delete from a list of all the presets. The "Delete" button (trash bin icon) appears under the list.  
   
 **Primary Actor**: System user  
   
@@ -20,4 +20,4 @@ A4) Preset is not deleted. Next go on with 1).
 
 [[images/NewAppraisalStep2View.png]]
 
-_Picture 1 - New Appraisal view: Step 2_
+_Picture 1 - Select Tests for Appraisal view_

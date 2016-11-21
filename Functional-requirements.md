@@ -42,9 +42,9 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 17. A user after selecting an appraisal history of some client and clicking on appraisal should see which age group formula was used to calculate test score and/or rating scale. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-age-group)] [[issue](https://github.com/health-reporter/health-reporter/issues/63)]
 18. A user after selecting an appraisal history of some client and clicking on test should see appraisal notes (if available). [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-appraisal-notes)] [[issue](https://github.com/health-reporter/health-reporter/issues/64)]
 19. A user shall be able to go back to the clients' table by clicking the 'Clients' button on the Clients appraisal history view. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Going-back-to-the-clients'-view)] [[issue](https://github.com/BA5S85/health-reporter/issues/20)]
-20. A user shall be able to add new presets when creating a new appraisal. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-presets-when-creating-a-new-appraisal)] [[issue](https://github.com/health-reporter/health-reporter/issues/96)]
-21. A user shall be able to delete presets when creating a new appraisal. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Delete-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
-22. A user shall be able to view presets when creating a new appraisal. [[use case](https://github.com/health-reporter/health-reporter/wiki/_View-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
+20. A user shall be able to add new presets when adding tests to appraisals. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/96)]
+21. A user shall be able to delete presets when adding tests to appraisals. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Delete-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
+22. A user shall be able to view presets when adding tests to appraisals. [[use case](https://github.com/health-reporter/health-reporter/wiki/_View-presets)] [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
 
 ## Requirements related to tests
 

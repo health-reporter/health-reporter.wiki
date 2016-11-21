@@ -1,4 +1,4 @@
-**Functional requirement**: A user shall be able to add new presets when creating a new appraisal. [[issue](https://github.com/health-reporter/health-reporter/issues/96)]   
+**Functional requirement**: A user shall be able to add new presets when adding tests to appraisals. [[issue](https://github.com/health-reporter/health-reporter/issues/96)]   
   
 **Precondition**: User is on the Select Tests for Appraisal view and has already chosen tests to add to a preset. The "Add these tests to a preset" button appears under the list of the tests.  
   

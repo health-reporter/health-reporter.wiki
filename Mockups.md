@@ -10,20 +10,16 @@
   
 [[images/TestsView.png]]
 
-## New Category view
-  
-[[images/NewCategoryView.png]]
-
 # Mockups related to appraisals
 
 ## Client Appraisal History view
   
 [[images/appraisalHistory.png]]
 
-## New Appraisal view: Step 1
+## New Appraisal view
 
 [[images/NewAppraisalStep1View.png]]
 
-## New Appraisal view: Step 2 (also Select Tests for Appraisal view)
+## Select Tests for Appraisal view
 
 [[images/NewAppraisalStep2View.png]]

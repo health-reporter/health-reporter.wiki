@@ -33,3 +33,41 @@ was changed to
 Added a new requirement:
 
 > A user shall be able to add new categories to the Tests view.
+
+# 3rd iteration
+
+## Functional requirements
+
+### 1
+
+Added a new requirement:
+
+> A user shall be able to add new client groups to the system.
+
+# 4th iteration
+
+## Functional requirements
+
+### 1
+
+> A user shall be able to add new presets when creating a new appraisal.
+
+was changed to
+
+> A user shall be able to add new presets when adding tests to appraisals.
+
+### 2
+
+> A user shall be able to delete presets when creating a new appraisal.
+
+was changed to
+
+> A user shall be able to delete presets when adding tests to appraisals.
+
+### 3
+
+> A user shall be able to view presets when creating a new appraisal.
+
+was changed to
+
+> A user shall be able to view presets when adding tests to appraisals.

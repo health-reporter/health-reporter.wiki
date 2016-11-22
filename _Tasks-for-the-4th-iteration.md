@@ -7,7 +7,7 @@
 # Requirements
 
 **Verify two non-functional requirements and document the results** [[issue](https://github.com/health-reporter/health-reporter/issues/74)]
-* Assignee: Sander
+* Assignee: Anna, Hele-Andra, Kristiina, Sander
 * Time estimation: 4 hours
 
 # Development
@@ -27,15 +27,15 @@
 * Time estimation: 1 hour
 
 **Implement showing overall ratings for health categories (in percents) in the Clients appraisal history view** [[issue](https://github.com/health-reporter/health-reporter/issues/60)]
-* Assignee: Hele-Andra
+* Assignee: Kristiina
 * Time estimation: 8 hours
 
 **Implement showing rating scales with different colors and explanations of the colors in the Clients appraisal history view** [[issue](https://github.com/health-reporter/health-reporter/issues/61)]
-* Assignee: Anna
+* Assignee: Kristiina
 * Time estimation: 24 hours
 
 **Implement showing a client's test score as a bold black line above the colorful scale in the Clients appraisal history** [[issue](https://github.com/health-reporter/health-reporter/issues/62)]
-* Assignee: Anna
+* Assignee: Kristiina
 * Time estimation: 4 hours
 
 **Implement showing a client's age range above the colorful scale in the Clients appraisal history** [[issue](https://github.com/health-reporter/health-reporter/issues/63)]
@@ -43,7 +43,7 @@
 * Time estimation: 2 hours
 
 **Implement showing notes for tests in the Clients appraisal history** [[issue](https://github.com/health-reporter/health-reporter/issues/64)]
-* Assignee: Hele-Andra
+* Assignee: Kristiina
 * Time estimation: 8 hours
 
 ## New appraisal view
@@ -52,16 +52,22 @@
 * Assignee: Kristiina
 * Time estimation: 4 hours
 
-**Implement deleting presets in the New Appraisal view** [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
-* Assignee: Anna
+**Implement deleting presets in the Select Tests for Appraisals view** [[issue](https://github.com/health-reporter/health-reporter/issues/69)]
+* Assignee: Hele-Andra
 * Time estimation: 2 hours
 
-**Implement showing presets in the New Appraisal view** [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
-* Assignee: Anna
+**Implement showing presets in the Select Tests for Appraisals view** [[issue](https://github.com/health-reporter/health-reporter/issues/70)]
+* Assignee: Hele-Andra
 * Time estimation: 2 hours
 
 ## Tests view
 
 **Implement adding formulas to tests** [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
 * Assignee: Hele-Andra
+* Time estimation: 12 hours
+
+## Other
+
+**Write the remaining automated tests that would cover most of the core use cases** [[issue](https://github.com/health-reporter/health-reporter/issues/135)]
+* Assignee: Sander
 * Time estimation: 12 hours

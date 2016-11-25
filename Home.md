@@ -6,7 +6,7 @@
 * [3rd iteration] (https://github.com/health-reporter/health-reporter/wiki/3rd-iteration) _7 November_
 * Select a project to peer-review _12 November_
 * [Peer review](https://github.com/health-reporter/health-reporter/wiki/Peer-review) _21 November_
-* Peer-review responses due _5 December_
+* [Peer review response](https://github.com/health-reporter/health-reporter/wiki/Peer-review-response) _5 December_
 * [4th iteration](https://github.com/health-reporter/health-reporter/wiki/4th-iteration) _5 December_
 * Final Demo Day _14 December_
 

@@ -22,7 +22,7 @@
   2. **Formula**
 7. **Description**
 
-Required fields are: 1. and 3.
+Required fields are: 1. and 3. A test can have zero or more age groups for ratings. If test has more than zero age groups for ratings then each age group must have at least two ratings. 
 
 **Primary Actor**: System user  
   

@@ -4,11 +4,10 @@
 * The application is expected to run on Windows.
 
 **Usability**
-* The application has a user manual in English.
 * The average user of the application must be able to use the application without any difficulties right away after reading the documentation.
 
 **Robustness**
-* The user should see notification message if he/she tries to insert invalid data into the text fields.
+* The user should see a notification message if he/she tries to insert invalid data into the text fields.
 
 **Performance**
 * Client’s complete appraisal history must be loaded within a second.

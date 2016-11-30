@@ -4,7 +4,7 @@
 * The application is expected to run on Windows.
 
 **Usability**
-* The average user of the application must be able to use the application without any difficulties right away after reading the documentation.
+* The average user of the application must be able to use all the features of the application without any difficulties within the first 10 minutes.
 
 **Robustness**
 * The user should see a notification message if he/she tries to insert invalid data into the text fields.

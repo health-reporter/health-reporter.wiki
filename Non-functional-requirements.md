@@ -4,7 +4,7 @@
 * The application is expected to run on Windows.
 
 **Usability**
-* The average user of the application must be able to use all the features of the application without any difficulties within the first 10 minutes.
+* The average user of the application must be able to use the main features of the application (adding and updating tests, clients and appraisals) without any difficulties with minimal or no assistance within the first 10 minutes.
 * Adding and updating tests, clients and appraisals should not take more than 4 steps.
 
 **Robustness**

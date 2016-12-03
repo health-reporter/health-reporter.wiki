@@ -68,15 +68,15 @@
 1. Added a label showing the first name, last name, age and gender of a selected client in the "Client Appraisal History" screen.
 1. Added a functionality to go back from the "Client Appraisal History" screen to the "Clients" tab.
 2. Added a functionality to go to the "Select Tests for Appraisal" screen from the "Client Appraisal History" screen and back.
-3. Added a functionality to go to the "New Appraisal view: Step 1" screen from the "Client Appraisal History" screen and back.
+3. Added a functionality to go to the "New Appraisal" screen from the "Client Appraisal History" screen and back.
 
 ### "Select Tests for Appraisal" screen
 
 1. Added a functionality to select tests for an appraisal in the "Select Tests for Appraisal" screen. You cannot do anything else with them though.
 
-### "New Appraisal view: Step 1" screen
+### "New Appraisal" screen
 
-1. Added a functionality to insert an appraiser's name and choose a date of an appraisal in the "New Appraisal view: Step 1" screen. You cannot do anything else yet.
+1. Added a functionality to insert an appraiser's name and choose a date of an appraisal in the "New Appraisal" screen. You cannot do anything else yet.
 
 ## Fixed bugs
 
@@ -93,4 +93,45 @@
 3. In test view user can't enter decimals to score column (NormF/NormM). [[issue](https://github.com/health-reporter/health-reporter/issues/99)]
 4. After returning from the Client Appraisal History view to the Clients view, the gender of the selected client is reset. [[issue](https://github.com/health-reporter/health-reporter/issues/100)]
 5. The "Select Tests for Appraisal" screen and the logic behind it are implemented only partially.
-6. The "New Appraisal view: Step 1" screen and the logic behind it are also not yet fully finished.
+6. The "New Appraisal" screen and the logic behind it are also not yet fully finished.
+
+# 4th iteration
+
+## Enhancements
+
+1. You can now rename test categories.
+2. The "Client Appraisal History" screen is much bigger that before, which makes it more convenient to use.
+3. The "No Cards" message that was shown when no client was chosen has been changed to a more intuitive "No information to show" message.
+4. A datepicker for selecting a client's birthdate now shows years first, so you do not have to go from days to months and from months to years anymore.
+5. Right after you've chosen a test or a client, a cursor now goes straight to the Name input field, which improves navigation by keyboard.
+6. When you click on the First Name input field in the "Clients" tab, the "No Name" disappears, so you do not have to backspace it yourself. Same applies for the Last Name input field.
+7. In the "Tests" tab, the "New age group" and "Delete age group" options are now placed near the age groups themselves, which is hopefully a more intuitive way to add and delete age groups.
+8. An "Add ratings" button in the "Tests" tab has been moved to the Ratings area, so that adding ratings could be more intuitive.
+9. For every popup window, the Esc key now closes it without saving anything and Enter leads you to the next screen or back to the parent screen saving all the data.
+10. Adding new test categories is now performed right in the Tests screen. No new screens are shown.
+11. When you click on the appraiser's name in the "New Appraisal" screen, "Enter Name" disappears, so you, once again, do not have to backspace anything.
+12. `TODO`
+
+## Added features
+
+`TODO`
+
+## Fixed bugs
+
+1. Application crashes when rating/meaning combobox dropdown is open and user changes gender tab. [[issue](https://github.com/health-reporter/health-reporter/issues/97)]
+2. Change in clients view genders dropdownlist values from 1/0 to Male/Female. [[issue](https://github.com/health-reporter/health-reporter/issues/98)]
+3. In test view user can't enter decimals to score column (normF/normM). [[issue](https://github.com/health-reporter/health-reporter/issues/99)]
+4. After returning from the Client Appraisal History view to the Clients view, the gender of the selected client is reset. [[issue](https://github.com/health-reporter/health-reporter/issues/100)]
+5. Test categories can't be deleted. [[issue](https://github.com/health-reporter/health-reporter/issues/101)]
+6. Rating description overwrites all ratings. [[issue](https://github.com/health-reporter/health-reporter/issues/108)]
+7. When searching for a client that does not exist, the program shows you the input fields for that client. [[issue](https://github.com/health-reporter/health-reporter/issues/111)]
+8. Remove the subcategory dropdown from the Tests view. [[issue](https://github.com/health-reporter/health-reporter/issues/115)]
+9. Add a field to select a weight for a test. [[issue](https://github.com/health-reporter/health-reporter/issues/116)]
+10. The Select Tests for Appraisal view should not go after the New Appraisal view. [[issue](https://github.com/health-reporter/health-reporter/issues/118)]
+11. Age for particular clients is not correctly calculated. [[issue](https://github.com/health-reporter/health-reporter/issues/126)]
+12. Program crashes after creating a new appraisal with a preset and then deleting a test that belongs under the preset. [[issue](https://github.com/health-reporter/health-reporter/issues/130)]
+13. Ratings should not be a required field. [[issue](https://github.com/health-reporter/health-reporter/issues/131)]
+14. When a client is chosen, after typing in one letter in a "search" or "searchAllClients" textboxes, the cursor disappears. [[issue](https://github.com/health-reporter/health-reporter/issues/134)]
+15. When changing age tabs in test view, last added rating will not be saved to db in some cases. [[issue](https://github.com/health-reporter/health-reporter/issues/139)]
+16. When groupsDataGrid and catsDataGrid selections have not yet been changed, it is impossible to rename a default group/category. [[issue](https://github.com/health-reporter/health-reporter/issues/140)]
+17. After renaming a group/category and hitting ENTER, the next row gets selected. [[issue](https://github.com/health-reporter/health-reporter/issues/141)]

@@ -114,11 +114,40 @@
 13. When you click on the Name input field in the "Tests" tab, the "No Name" disappears, so you do not have to backspace it.
 14. The message window appearing after the "New age group" in the "Tests" tab has been chosen is now hopefully more helpful to new users, as it shows an example of what needs to be inserted.
 15. Added 4 tooltips for Weight, Units, Decimals and Ratings fields that tell users why these fields are necessary and what needs to be inserted into each one of them. In order to read them, hover over the "?" sign next to the labels for the fields.
-16. `TODO`
+16. You can now navigate in the "Client Appraisal History" screen appraisal history table with a Tab key from top to bottom, which makes it easier to insert data for a particular appraisal.
+17. `TODO`
+
+## Removed features
+
+1. Removed subcategories for tests.
 
 ## Added features
 
-`TODO`
+### "Client Appraisal History" screen
+
+1. Added a column in the appraisal history table with a name of "Units", showing units of measurement for every test.
+2. Added a label that shows a client's group under the client's name, age and sex.
+3. Added a functionality to insert test scores for each test in the appraisal history table. Just select a cell and insert a test result to do so.
+4. Added a label, which for each test result shows a rating age range that the client's age falls into.
+5. Added a functionality to show rating scales with different colors and explanations of the colors in the bottom of the "Client Appraisal History" screen.
+6. Added a functionality to show overall scores for health categories in percents. You can find them in the table on the left side of the "Client Appraisal History" screen, under the "Appraisals by Category" label.
+7. Added a functionality to show test results for particular categories. Choose a category under the "Appraisals by Category" label to see them.
+8. Added a functionality to show a client's test score as a bold black line above the colorful rating scale in the bottom of the "Client Appraisal History" screen.
+9. Added a functionality to add and show notes for test results.
+10. Added a functionality to show a colourful dot next to a test name in the appraisal history table that indicates how good the latest client's results are for this particular test.
+
+### "Select Tests for Appraisal" screen
+
+1. Added a functionality to show presets. Presets are shown on the right side of the "Select Tests for Appraisal" screen.
+2. Added a functionality to add new presets, giving them a name. Select tests and press "Add these tests to a preset" button to do so.
+3. Added a functionality to see what tests are in the presets. Choose a preset and add "View tests" to do so.
+4. Added a functionality to delete presets. Select a preset and press the trash bin icon to delete it.
+5. Added a functionality to show tests within each category. They are shown in the left part of the "Select Tests for Appraisal" screen.
+6. Added a functionality to select tests and presets and add them to the appraisal history table. Press "Ok" to do so.
+
+### "New Appraisal" screen
+
+1. Added a functionality to create new appraisals, after the name of the appraiser and the date of the appraisal have been selected. After creating a new appraisal, a new column is added to the appraisal history table in the "Client Appraisal History" screen.
 
 ## Fixed bugs
 

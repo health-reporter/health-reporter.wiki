@@ -25,8 +25,13 @@ which are three the most fundamental features of our app. We have monitored the 
 
 * **Age:** 57
 * **Computer proficiency:** intermediate
-* **External support:** the user needed help with translating some words into their native language.
+* **External support:**
+  * the user needed help with translating some words into their native language;
+  * the user did not understand how to save changes to clients, so we had to explain that everything is saved automatically;
+  * the user needed help understanding what an appraisal is.
 * **Results:** the user has successfully added a client and a test, however, they did not figure out a way to add an appraisal.
+
+In this video, the "Add or show appraisals" button is called "Show appraisal history". Also there are no tooltips that appear when hovering over the big buttons with a blue border. This is due to using an older version of the app for this acceptance test.
 
 ### User 3
 
@@ -34,10 +39,11 @@ which are three the most fundamental features of our app. We have monitored the 
 
 * **Age:** 19
 * **Computer proficiency:** intermediate
-* **External support:** the user couldn't figure out how to save inserted data. Had to explain that the application will save everything automatically.
+* **External support:** the user couldn't figure out how to save inserted data. We had to explain that the application will save everything automatically.
 * **Results:** during the 10 minutes, the user has successfully created a client, a test and an appraisal. However, while adding new test the user couldn't find a button for deleting age group and accidentally deleted the whole test. The user also said that UI elements should be larger.
 
 Note that in the video you can see that there is a small bug with graphics in appraisal history. It was fixed afterwards.
+
 ### User 4
 
 [[video]()]
@@ -55,6 +61,8 @@ Note that in the video you can see that there is a small bug with graphics in ap
 * **Computer proficiency:** intermediate  
 * **External support:** no  
 * **Results:** the user created a client, a test and added an appraisal with no help, user also tested search mechanism.
+
+Please note that this user is using an older version of the app.
 
 ## Verdict
 

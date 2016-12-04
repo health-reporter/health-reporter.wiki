@@ -30,13 +30,14 @@ which are three the most fundamental features of our app. We have monitored the 
 
 ### User 3
 
-[[video]()]
+[[video](https://www.dropbox.com/s/f3p7mzgnbzw3hmq/Acceptance_testing.webm?dl=0)]
 
-* **Age:** `TODO`
-* **Computer proficiency:** `TODO`
-* **External support:** `TODO`
-* **Results:** `TODO`
+* **Age:** 19
+* **Computer proficiency:** intermediate
+* **External support:** the user couldn't figure out how to save inserted data. Had to explain that the application will save everything automatically.
+* **Results:** during the 10 minutes, the user has successfully created a client, a test and an appraisal. However, while adding new test the user couldn't find a button for deleting age group and accidentally deleted the whole test. The user also said that UI elements should be larger.
 
+Note that in the video you can see that there is a small bug with graphics in appraisal history. It was fixed afterwards.
 ### User 4
 
 [[video]()]

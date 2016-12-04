@@ -12,21 +12,21 @@ which are three the most fundamental features of our app. We have monitored the 
 
 ### User 1
 
-[[video](https://www.youtube.com/watch?v=m3kAWgueW88&feature=youtu.be)]
+[[video](https://www.youtube.com/watch?v=1bQE0QuppRc&feature=youtu.be)]
 
 * **Age:** 27
 * **Computer proficiency:** intermediate
 * **External support:** no
-* **Results:** during the 10 minutes, the user has successfully created a client, a test and an appraisal. Besides, the user has also deleted a test, added age groups and inserted ratings for these age groups.
+* **Results:** during the 10 minutes, the user has successfully created a client, a test and an appraisal.
 
 ### User 2
 
-[[video](https://www.youtube.com/watch?v=NrAVpM_n0Bk)]
+[[video]()]
 
-* **Age:** 25  
-* **Computer proficiency:** intermediate  
-* **External support:** no  
-* **Results:** User created client, test and added appraisal with no help, user also tested search mechanism.
+* **Age:** `TODO`
+* **Computer proficiency:** `TODO`
+* **External support:** `TODO`
+* **Results:** `TODO`
 
 ### User 3
 
@@ -48,12 +48,12 @@ which are three the most fundamental features of our app. We have monitored the 
 
 ### User 5
 
-[[video]()]
+[[video](https://www.youtube.com/watch?v=NrAVpM_n0Bk)]
 
-* **Age:** `TODO`
-* **Computer proficiency:** `TODO`
-* **External support:** `TODO`
-* **Results:** `TODO`
+* **Age:** 25  
+* **Computer proficiency:** intermediate  
+* **External support:** no  
+* **Results:** User created a client, a test and added an appraisal with no help, user also tested search mechanism.
 
 ## Verdict
 

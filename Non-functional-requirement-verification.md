@@ -14,19 +14,19 @@ which are three the most fundamental features of our app. We have monitored the 
 
 [[video](https://www.youtube.com/watch?v=1bQE0QuppRc&feature=youtu.be)]
 
-* **Age:** 27
+* **Age:** 35
 * **Computer proficiency:** intermediate
 * **External support:** no
 * **Results:** during the 10 minutes, the user has successfully created a client, a test and an appraisal.
 
 ### User 2
 
-[[video]()]
+[[video](https://www.youtube.com/watch?v=yWNYd-qvOtk&feature=youtu.be)]
 
-* **Age:** `TODO`
-* **Computer proficiency:** `TODO`
-* **External support:** `TODO`
-* **Results:** `TODO`
+* **Age:** 57
+* **Computer proficiency:** intermediate
+* **External support:** the user needed help with translating some words into their native language.
+* **Results:** the user has successfully added a client and a test, however, they did not figure out a way to add an appraisal.
 
 ### User 3
 
@@ -53,7 +53,7 @@ which are three the most fundamental features of our app. We have monitored the 
 * **Age:** 25  
 * **Computer proficiency:** intermediate  
 * **External support:** no  
-* **Results:** User created a client, a test and added an appraisal with no help, user also tested search mechanism.
+* **Results:** the user created a client, a test and added an appraisal with no help, user also tested search mechanism.
 
 ## Verdict
 

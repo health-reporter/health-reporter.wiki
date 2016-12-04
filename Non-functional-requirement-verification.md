@@ -2,7 +2,7 @@
 
 ## The average user of the application must be able to use the main features of the application (adding and updating tests, clients and appraisals) without any difficulties with minimal or no assistance within the first 10 minutes.
 
-To verify this requirement, we have chosen five end users to allow them to use our application and see how easy it is for them. We have briefly described the main purpose of the application to each one of them and asked them to use it for 10 minutes. We then asked them to try and
+To verify this requirement, we have chosen five end users to allow them to use our application and see how easy it is for them. We have briefly described the main purpose of the application to each one of them and asked them to use it for 10 minutes. During these 10 minutes, we asked them to try and
 
 1. add a client,
 2. add a test,
@@ -12,12 +12,12 @@ which are three the most fundamental features of our app. We have monitored the 
 
 ### User 1
 
-[[video]()]
+[[video](https://www.youtube.com/watch?v=m3kAWgueW88&feature=youtu.be)]
 
-* **Age:** `TODO`
-* **Computer proficiency:** `TODO`
-* **External support:** `TODO`
-* **Results:** `TODO`
+* **Age:** 27
+* **Computer proficiency:** intermediate
+* **External support:** no
+* **Results:** during the 10 minutes, the user has successfully created a client, a test and an appraisal. Besides, the user has also deleted a test, added age groups and inserted ratings for these age groups.
 
 ### User 2
 

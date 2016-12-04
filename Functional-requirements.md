@@ -56,9 +56,8 @@ A „preset“ is a group of predefined tests that users can choose for a new cl
 23. A user shall be able to delete tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Deleting-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/50)]
 24. A user shall be able to view their tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-inserted-tests)] [[issue](https://github.com/BA5S85/health-reporter/issues/26)]
 25. A user shall be able to search tests by name. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Searching-tests)] [[issue](https://github.com/health-reporter/health-reporter/issues/65)]
-26. A user shall be able to enter formulas to compute additional health indicators. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-formulas-to-compute-health-indicators)] [[issue](https://github.com/health-reporter/health-reporter/issues/59)]
-27. A user shall be able to add new categories for tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-categories)] [[issue](https://github.com/BA5S85/health-reporter/issues/53)]
-28. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
+26. A user shall be able to add new categories for tests. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Adding-new-categories)] [[issue](https://github.com/BA5S85/health-reporter/issues/53)]
+27. A user shall be able to see all the tests that belong under the category that the user has clicked on. [[use case](https://github.com/health-reporter/health-reporter/wiki/_Seeing-tests-after-clicking-on-category.)] [[issue](https://github.com/BA5S85/health-reporter/issues/51)]
 
 ## Requirements related to the whole system
 

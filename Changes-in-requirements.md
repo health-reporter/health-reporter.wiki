@@ -71,3 +71,11 @@ was changed to
 was changed to
 
 > A user shall be able to view presets when adding tests to appraisals.
+
+### 4
+
+Deleted the requirement
+
+> A user shall be able to enter formulas to compute additional health indicators.
+
+This functionality has not been critical from the beginning. When the time to implement it has come, we realized that it may have required changing the internal structure of the application so that it could work, and that it is too difficult to do. Furthermore, due to the fact that we have spent a good part of the 3rd iteration redoing the design of the app, which has seriously held the progress back, we found ourselves in the situation when we just didn't have time to make such drastic changes. We hence decided to leave this feature out of the final version.

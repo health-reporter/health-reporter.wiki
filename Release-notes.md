@@ -127,14 +127,15 @@
 
 1. Added a column in the appraisal history table with a name of "Units", showing units of measurement for every test.
 2. Added a label that shows a client's group under the client's name, age and sex.
-3. Added a functionality to insert test scores for each test in the appraisal history table. Just select a cell and insert a test result to do so.
-4. Added a label, which for each test result shows a rating age range that the client's age falls into.
-5. Added a functionality to show rating scales with different colors and explanations of the colors in the bottom of the "Client Appraisal History" screen.
-6. Added a functionality to show overall scores for health categories in percents. You can find them in the table on the left side of the "Client Appraisal History" screen, under the "Appraisals by Category" label.
-7. Added a functionality to show test results for particular categories. Choose a category under the "Appraisals by Category" label to see them.
-8. Added a functionality to show a client's test score as a bold black line above the colorful rating scale in the bottom of the "Client Appraisal History" screen.
-9. Added a functionality to add and show notes for test results.
-10. Added a functionality to show a colourful dot next to a test name in the appraisal history table that indicates how good the latest client's results are for this particular test.
+3. Added a functionality to show all the tests that have been added to the appraisal history table.
+4. Added a functionality to insert test scores for each test in the appraisal history table. Just select a cell and insert a test result to do so.
+5. Added a label, which for each test result shows a rating age range that the client's age falls into.
+6. Added a functionality to show rating scales with different colors and explanations of the colors in the bottom of the "Client Appraisal History" screen.
+7. Added a functionality to show overall scores for health categories in percents. You can find them in the table on the left side of the "Client Appraisal History" screen, under the "Appraisals by Category" label.
+8. Added a functionality to show test results for particular categories. Choose a category under the "Appraisals by Category" label to see them.
+9. Added a functionality to show a client's test score as a bold black line above the colorful rating scale in the bottom of the "Client Appraisal History" screen.
+10. Added a functionality to add and show notes for test results. You can find notes after clicking on any test result cell. They will be seen in the bottom left corner of the "Client Appraisal History" screen.
+11. Added a functionality to show a colourful dot next to a test name in the appraisal history table that indicates how good the latest client's results are for this particular test.
 
 ### "Select Tests for Appraisal" screen
 

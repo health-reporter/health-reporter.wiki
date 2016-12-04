@@ -110,7 +110,11 @@
 9. For every popup window, the Esc key now closes it without saving anything and Enter leads you to the next screen or back to the parent screen saving all the data.
 10. Adding new test categories is now performed right in the Tests screen. No new screens are shown.
 11. When you click on the appraiser's name in the "New Appraisal" screen, "Enter Name" disappears, so you, once again, do not have to backspace anything.
-12. `TODO`
+12. When clicking on a cell in the table in the "Client Appraisal History" screen, only that cell gets selected - not the whole row.
+13. When you click on the Name input field in the "Tests" tab, the "No Name" disappears, so you do not have to backspace it.
+14. The message window appearing after the "New age group" in the "Tests" tab has been chosen is now hopefully more helpful to new users, as it shows an example of what needs to be inserted.
+15. Added 4 tooltips for Weight, Units, Decimals and Ratings fields that tell users why these fields are necessary and what needs to be inserted into each one of them. In order to read them, hover over the "?" sign next to the labels for the fields.
+16. `TODO`
 
 ## Added features
 

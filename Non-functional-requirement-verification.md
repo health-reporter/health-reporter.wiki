@@ -21,12 +21,12 @@ which are three the most fundamental features of our app. We have monitored the 
 
 ### User 2
 
-[[video]()]
+[[video](https://www.youtube.com/watch?v=NrAVpM_n0Bk)]
 
-* **Age:** `TODO`
-* **Computer proficiency:** `TODO`
-* **External support:** `TODO`
-* **Results:** `TODO`
+* **Age:** 25  
+* **Computer proficiency:** intermediate  
+* **External support:** no  
+* **Results:** User created client, test and added appraisal with no help, user also tested search mechanism.
 
 ### User 3
 

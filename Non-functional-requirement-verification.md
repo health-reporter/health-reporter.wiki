@@ -55,6 +55,50 @@ which are three the most fundamental features of our app. We have monitored the 
 * **External support:** `TODO`
 * **Results:** `TODO`
 
-## Adding and updating tests, clients and appraisals should not take more than 4 steps.
+## Verdict
 
 `TODO`
+
+## Adding and updating tests, clients and appraisals should not take more than 4 steps.
+
+### Adding a test
+
+1. When on the "Tests" tab, choose a category for the test.
+2. Click on the "+" button.
+3. Click on the "New test" button.
+4. Fill in the necessary fields.
+
+### Updating a test
+
+1. When on the "Tests" tab, choose a category where the test is.
+2. Choose the test you want to update.
+3. Update the necessary fields.
+
+### Adding a client
+
+1. When on the "Clients" tab, choose a group for the client.
+2. Click on the "+" button.
+3. Click on the "New client" button.
+4. Fill in the necessary fields.
+
+### Updating a client
+
+1. When on the "Clients" tab, choose a group where the client is.
+2. Choose the client you want to update.
+3. Update the necessary fields.
+
+### Adding an appraisal
+
+1. When on the "Client Appraisal History" screen, click on the "New appraisal" button.
+2. Fill in all the fields.
+3. Press "Next".
+4. (optional, if the tests for the appraisal history table have not yet been added) Click on the "Add tests" button and then select the necessary tests.
+5. Fill in the cells in the appraisal history table with the necessary data.
+
+### Updating an appraisal
+
+1. When on the "Client Appraisal History" screen, fill in the cells in the appraisal history table with the new data.
+
+## Verdict
+
+Generally, performing all the above-named actions from the beginning to the end require 3 to 4 steps. Only one action may require more steps (adding new appraisal), if the tests for appraisals have not yet been added to the appraisal history table. Since adding tests can only be done once, the user does not have to add them later on if they don't need any more tests, hence minimizing the amount of steps required to 4. We, therefore, consider this requirement verified.

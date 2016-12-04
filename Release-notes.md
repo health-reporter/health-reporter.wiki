@@ -115,7 +115,6 @@
 14. The message window appearing after the "New age group" in the "Tests" tab has been chosen is now hopefully more helpful to new users, as it shows an example of what needs to be inserted.
 15. Added 4 tooltips for Weight, Units, Decimals and Ratings fields that tell users why these fields are necessary and what needs to be inserted into each one of them. In order to read them, hover over the "?" sign next to the labels for the fields.
 16. You can now navigate in the "Client Appraisal History" screen appraisal history table with a Tab key from top to bottom, which makes it easier to insert data for a particular appraisal.
-17. `TODO`
 
 ## Removed features
 

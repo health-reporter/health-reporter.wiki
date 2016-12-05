@@ -46,12 +46,12 @@ Note that in the video you can see that there is a small bug with graphics in ap
 
 ### User 4
 
-[[video](https://youtu.be/TjBBf54qjgM.)]
+[[video](https://youtu.be/TjBBf54qjgM)]
 
 * **Age:** 36
 * **Computer proficiency:** Intermediate
 * **External support:** No
-* **Results:** The user created a client (and a group), a test (and a category) and added an appraisal.
+* **Results:** the user created a client, a test and added an appraisal.
 
 ### User 5
 
@@ -66,7 +66,7 @@ Please note that this user is using an older version of the app.
 
 ## Verdict
 
-`TODO`
+The app passes the acceptance test, as most users manage to finish their tasks in the given time. However, some parts of the UI have to be redesigned in order for older users (age 55+) to understand the system better.
 
 ## Adding and updating tests, clients and appraisals should not take more than 4 steps.
 

@@ -46,12 +46,12 @@ Note that in the video you can see that there is a small bug with graphics in ap
 
 ### User 4
 
-[[video]()]
+[[video](https://youtu.be/TjBBf54qjgM.)]
 
-* **Age:** `TODO`
-* **Computer proficiency:** `TODO`
-* **External support:** `TODO`
-* **Results:** `TODO`
+* **Age:** 36
+* **Computer proficiency:** Intermediate
+* **External support:** No
+* **Results:** The user created a client (and a group), a test (and a category) and added an appraisal.
 
 ### User 5
 

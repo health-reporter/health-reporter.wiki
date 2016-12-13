@@ -8,7 +8,8 @@
 * [Peer review](https://github.com/health-reporter/health-reporter/wiki/Peer-review) _21 November_
 * [Peer review response](https://github.com/health-reporter/health-reporter/wiki/Peer-review-response) _5 December_
 * [4th iteration](https://github.com/health-reporter/health-reporter/wiki/4th-iteration) _5 December_
-* Final Demo Day _14 December_
+* Final demo day _14 December_
 
 # Other
 * [Communication with the client](https://github.com/BA5S85/health-reporter/wiki/Communication-with-the-client)
+* [Project summary](https://github.com/health-reporter/health-reporter/wiki/Project-summary)
